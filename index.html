@@ -1,373 +1,341 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-dNHK5Tp2nID/7tja1n9tbrLVA/NGb7uCUggJY/8Ju9A=' 'sha256-uAKxNo8OHvNoBK/bT2B12aWSdfyEDwb+Re+a8gMFmFs=' 'sha256-IOD1xs6UpvQedI/BM4RKr73CD2vfF04XDnwgoAIOC/k='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbf9f4"><meta name="description" content="Storkino: your baby&#x27;s care, family coordination, and lifetime memories in one place.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7rxrwDyWrayPJ6G+mEs2irIKnAwmcAzgF61iQWIIJiU='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="alternate" hreflang="en" href="https://storkino.com/"><link rel="alternate" hreflang="tr" href="https://storkino.com/tr/"><link rel="alternate" hreflang="de" href="https://storkino.com/de/"><link rel="alternate" hreflang="fr" href="https://storkino.com/fr/"><link rel="alternate" hreflang="es" href="https://storkino.com/es/"><link rel="alternate" hreflang="x-default" href="https://storkino.com/"><meta property="og:locale" content="en_GB"><meta property="og:url" content="https://storkino.com/"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://storkino.com/#org", "name": "Storkino", "url": "https://storkino.com/", "logo": "https://storkino.com/assets/logo-192.png"}, {"@type": "WebSite", "@id": "https://storkino.com/#website", "name": "Storkino", "url": "https://storkino.com/", "inLanguage": "en", "publisher": {"@id": "https://storkino.com/#org"}}, {"@type": "MobileApplication", "name": "Storkino", "description": "Baby tracker for iPhone: log feeds, sleep and nappies in one tap, with WHO growth charts and a growth map from birth to school. No account, no ads.", "operatingSystem": "iOS", "applicationCategory": "HealthApplication", "url": "https://storkino.com/", "inLanguage": "en", "publisher": {"@id": "https://storkino.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. Storkino needs no login. Your records stay on your iPhone and it works offline."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Daily logging, care guides, the emergency card and your child's current growth stage are free. Premium unlocks all stages, PDF reports such as the doctor brief, sleep history older than 7 days and more than three reminders. It is monthly, yearly or a one-off purchase, paid through Apple."}}, {"@type": "Question", "name": "Can my family use it too?", "acceptedAnswer": {"@type": "Answer", "text": "The first version runs on one phone; sharing between phones comes in a later version."}}, {"@type": "Question", "name": "Will there be an Android version?", "acceptedAnswer": {"@type": "Answer", "text": "Storkino is being built for iPhone first. There is no Android timeline yet."}}, {"@type": "Question", "name": "Which countries does it work in?", "acceptedAnswer": {"@type": "Answer", "text": "31 countries are recognised from your phone's time zone and region setting; no location is requested. Official vaccine schedules cover Türkiye, the US, the UK and Germany; elsewhere the app names the official source."}}, {"@type": "Question", "name": "Does Storkino diagnose?", "acceptedAnswer": {"@type": "Answer", "text": "No. Storkino is a logging and guidance app; it does not diagnose, does not suggest doses and does not replace your doctor. In an emergency, call your local emergency number."}}]}]}</script>
+<title>Storkino: baby tracker and growth map for iPhone</title>
+<meta name="description" content="Baby tracker for iPhone: log feeds, sleep and nappies in one tap, with WHO growth charts and a growth map from birth to school. No account, no ads.">
 <link rel="canonical" href="https://storkino.com/">
-<meta property="og:type" content="website"><meta property="og:title" content="Storkino — Small moments, big stories.">
-<meta property="og:description" content="Your baby&#x27;s care, family coordination, and lifetime memories in one place.">
+<meta property="og:type" content="website"><meta property="og:title" content="Storkino: small moments, a big story">
+<meta property="og:description" content="Log feeds, sleep and nappies in one tap. No account, no ads; your records stay on your iPhone.">
 <meta property="og:image" content="https://storkino.com/assets/hero.webp"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-<link rel="preload" as="image" href="/assets/hero.webp" fetchpriority="high">
-<noscript><style>
-/* latin-ext */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(/assets/fonts/DMSans-latin-ext-7477c839.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(/assets/fonts/DMSans-latin-f71cbe2c.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url(/assets/fonts/DMSans-latin-ext-7477c839.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url(/assets/fonts/DMSans-latin-f71cbe2c.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(/assets/fonts/DMSans-latin-ext-7477c839.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(/assets/fonts/DMSans-latin-f71cbe2c.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(/assets/fonts/DMSans-latin-ext-7477c839.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(/assets/fonts/DMSans-latin-f71cbe2c.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Fraunces';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url(/assets/fonts/Fraunces-latin-ext-fa7580ac.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Fraunces';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url(/assets/fonts/Fraunces-latin-9bf2a442.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Fraunces';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(/assets/fonts/Fraunces-latin-ext-fa7580ac.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Fraunces';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(/assets/fonts/Fraunces-latin-9bf2a442.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Fraunces';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(/assets/fonts/Fraunces-latin-ext-fa7580ac.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Fraunces';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(/assets/fonts/Fraunces-latin-9bf2a442.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-.reveal{opacity:1!important;transform:none!important}</style></noscript>
-<link rel="alternate" hreflang="en" href="https://storkino.com/"><link rel="alternate" hreflang="tr" href="https://storkino.com/tr/"><link rel="alternate" hreflang="de" href="https://storkino.com/de/"><link rel="alternate" hreflang="fr" href="https://storkino.com/fr/"><link rel="alternate" hreflang="es" href="https://storkino.com/es/"><link rel="alternate" hreflang="x-default" href="https://storkino.com/"><meta property="og:locale" content="en_US"><meta property="og:url" content="https://storkino.com/"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://storkino.com/#org", "name": "Storkino", "url": "https://storkino.com/", "logo": "https://storkino.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://storkino.com/#website", "name": "Storkino", "url": "https://storkino.com/", "inLanguage": "en", "publisher": {"@id": "https://storkino.com/#org"}}, {"@type": "MobileApplication", "name": "Storkino", "description": "Storkino: your baby's care, family coordination, and lifetime memories in one place.", "operatingSystem": "iOS, Android", "applicationCategory": "LifestyleApplication", "url": "https://storkino.com/", "inLanguage": "en", "publisher": {"@id": "https://storkino.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Storkino?", "acceptedAnswer": {"@type": "Answer", "text": "A mobile app that brings together tracking baby care, coordinating with family, and preserving special moments in one experience."}}, {"@type": "Question", "name": "Will it be on platforms other than iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Storkino is being built for iPhone first. No timeline for Android yet; join the early access list to stay in the loop."}}, {"@type": "Question", "name": "Can family members use it together?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can share handoff notes and care info with family and caregivers. End-to-end encrypted family sync will be optional in the full release."}}, {"@type": "Question", "name": "Is my data safe?", "acceptedAnswer": {"@type": "Answer", "text": "Records live on your phone. If you turn on family sync, records are encrypted before they leave; our server only holds encrypted data. No ads, no tracking. Details in our privacy policy."}}]}]}</script>
-<title>Storkino — Small moments, big stories.</title>
-
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="preload" as="image" href="/assets/hero.webp" imagesrcset="/assets/hero-800.webp 800w, /assets/hero.webp 1500w" imagesizes="(max-width:900px) calc(100vw - 32px), 460px" fetchpriority="high">
 <style>
-:root{--ink:#172638;--muted:#65717d;--cream:#fbf9f4;--white:#fff;--blue:#4267df;--coral:#f18b70;--line:#e9e6df;--shadow:0 22px 65px rgba(25,37,51,.09)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}a{text-decoration:none;color:inherit}button,input{font:inherit}button{cursor:pointer}::selection{background:#f9d4c6}.container{width:min(1180px,calc(100% - 48px));margin:auto}.serif,h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.045em}header{height:84px;display:flex;align-items:center;position:relative;z-index:10}.nav{display:flex;align-items:center;justify-content:space-between;width:100%}.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:25px;letter-spacing:-1.5px}.logo-mark{width:36px;height:36px;border-radius:12px;background:#e6ebff;display:grid;place-items:center;color:var(--blue);font-size:22px;transform:rotate(-7deg)}.navlinks{display:flex;gap:34px;align-items:center;font-size:14px;font-weight:600;color:#4c5968}.navlinks a:hover{color:var(--blue)}.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 23px;border-radius:100px;font-weight:700;font-size:14px;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s}.button:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(66,103,223,.17)}.button.primary{background:var(--blue);color:white}.button.light{background:white;border-color:var(--line)}.button.dark{background:var(--ink);color:white}.menu-toggle{display:none;background:transparent;border:0;font-size:24px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.18em;font-weight:800;color:#5269ae;display:inline-flex;align-items:center;gap:10px}.eyebrow:before{content:'';width:23px;height:2px;background:var(--coral)}.hero{padding:35px 0 104px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1fr 1.04fr;align-items:center;gap:35px}.hero h1{font-size:clamp(54px,5.7vw,84px);line-height:1.04;margin:24px 0}.hero h1 em{font-style:normal;color:var(--blue)}.hero p{max-width:495px;font-size:17px;line-height:1.8;color:var(--muted);margin-bottom:30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.micro{font-size:12px;color:#7c8790;margin-top:20px}.hero-visual{position:relative;min-height:560px;display:grid;place-items:center}.hero-image{width:100%;height:510px;object-fit:cover;object-position:center;border-radius:49% 49% 34% 34% / 40% 40% 27% 27%;box-shadow:var(--shadow)}.orbit{position:absolute;inset:5% -3% auto auto;width:130px;height:130px;border:1px solid #e6c8af;border-radius:50%;pointer-events:none}.sparkle{position:absolute;color:#f2a85d;font-size:35px}.s1{top:10%;left:-5%}.s2{bottom:14%;right:-3%}.float-card{position:absolute;background:#fffefb;border:1px solid #eee9e0;border-radius:19px;padding:14px 17px;box-shadow:0 16px 42px #29374620;display:flex;align-items:center;gap:11px;animation:float 5s ease-in-out infinite}.float-card strong{display:block;font-size:13px}.float-card small{display:block;color:var(--muted);margin-top:4px;font-size:11px}.fc1{left:-9%;bottom:18%}.fc2{right:-7%;top:22%;animation-delay:-2.5s}.bubble{height:37px;width:37px;border-radius:13px;background:#e9eeff;display:grid;place-items:center;font-size:20px}.fc2 .bubble{background:#fff0e9}@keyframes float{50%{transform:translateY(-10px)}}.trust{display:flex;align-items:center;justify-content:center;gap:12px;padding:21px 0 26px;color:#87909a;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}.trust i{width:5px;height:5px;background:#e3b39d;border-radius:50%}.section{padding:106px 0}.section-head{text-align:center;max-width:750px;margin:0 auto 52px}.section-head h2{font-size:clamp(39px,4.5vw,59px);line-height:1.15;margin:16px 0}.section-head p{color:var(--muted);line-height:1.75;font-size:16px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}.feature{border:1px solid var(--line);background:#fff;border-radius:25px;padding:30px;min-height:282px;transition:transform .25s,box-shadow .25s}.feature:hover{transform:translateY(-7px);box-shadow:var(--shadow)}.feature .ico{font-size:25px;width:55px;height:55px;border-radius:17px;display:grid;place-items:center;margin-bottom:26px}.feature:nth-child(1) .ico{background:#e8eeff}.feature:nth-child(2) .ico{background:#fff0e8}.feature:nth-child(3) .ico{background:#e8f4ee}.feature:nth-child(4) .ico{background:#fff4da}.feature:nth-child(5) .ico{background:#f1eaff}.feature:nth-child(6) .ico{background:#e7f3f8}.feature h3{font-size:25px;margin:0 0 12px}.feature p{color:var(--muted);font-size:14px;line-height:1.8;margin:0}.showcase{background:#edf1ff;border-radius:35px;padding:65px 65px 0;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}.showcase h2{font-size:clamp(38px,4vw,57px);line-height:1.13;margin:18px 0}.showcase p{color:#64718c;line-height:1.8}.showcase .button{margin-top:15px}.phone-wrap{height:470px;display:flex;align-items:end;justify-content:center;position:relative}.phone{width:265px;height:490px;background:#fff;border:9px solid #1c2c43;border-bottom-width:11px;border-radius:43px;box-shadow:0 26px 70px #283f6b30;overflow:hidden;transform:rotate(5deg);position:relative}.phone:before{content:'';position:absolute;z-index:2;top:8px;left:50%;transform:translateX(-50%);width:79px;height:22px;border-radius:20px;background:#1c2c43}.phone-inner{padding:39px 17px 18px;height:100%;background:#fbf9f4}.phone-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#758294}.phone h4{font-family:Fraunces,serif;font-size:28px;line-height:1.12;margin:20px 0}.phone-hero{height:132px;border-radius:18px;background:linear-gradient(130deg,#dce7ff,#ffecdf);display:flex;align-items:center;padding:13px;gap:10px}.phone-hero img{width:95px;height:108px;object-fit:cover;border-radius:15px}.phone-hero strong{font-size:12px}.phone-hero small{font-size:10px;color:#61718a;display:block;margin-top:5px}.phone-label{font-weight:700;font-size:11px;margin:18px 0 9px}.phone-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.phone-tile{border-radius:13px;background:white;padding:11px 5px;text-align:center;font-size:18px}.phone-tile small{display:block;font-size:9px;margin-top:5px;color:#677789}.stories{display:grid;grid-template-columns:1fr 1fr;gap:20px}.story{position:relative;min-height:350px;border-radius:28px;overflow:hidden;background:#f4ece6}.story img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.story:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,25,40,.8),transparent 65%)}.story-content{position:absolute;z-index:1;bottom:0;padding:30px;color:white}.story-content h3{font-size:31px;margin:8px 0}.story-content p{font-size:13px;max-width:340px;line-height:1.65;color:#f1f0ef}.story-tag{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:800}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:45px}.step{border-top:1px solid #d9d8d3;padding-top:22px}.step .num{color:var(--coral);font-weight:800;font-size:13px}.step h3{font-size:26px;margin:13px 0 8px}.step p{font-size:14px;color:var(--muted);line-height:1.8}.cta{border-radius:36px;background:var(--ink);color:white;text-align:center;padding:85px 25px;position:relative;overflow:hidden}.cta:before,.cta:after{content:'✳';position:absolute;color:#e6aa86;font-size:130px;opacity:.25}.cta:before{top:-45px;left:5%}.cta:after{bottom:-50px;right:6%}.cta h2{font-size:clamp(40px,5vw,65px);margin:15px auto;max-width:680px;line-height:1.12}.cta p{color:#c0cbd5;margin:0 auto 28px;max-width:500px;line-height:1.8}.cta .button{background:#fff;color:var(--ink)}.faq{max-width:820px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:21px 0}.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}.faq summary:after{content:'+';color:var(--blue);font-size:22px}.faq details[open] summary:after{content:'−'}.faq p{color:var(--muted);line-height:1.8;font-size:14px}footer{padding:60px 0 30px;border-top:1px solid var(--line);margin-top:100px}.foot{display:flex;justify-content:space-between;gap:25px;align-items:start}.foot p{color:var(--muted);font-size:13px;max-width:340px;line-height:1.8}.footlinks{display:flex;gap:24px;font-size:13px;color:#66717e}.copyright{font-size:12px;color:#89929c;margin-top:50px}.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-visual{max-width:650px;margin:auto;width:100%}.hero-copy{text-align:center}.hero p{margin-left:auto;margin-right:auto}.actions{justify-content:center}.features{grid-template-columns:repeat(2,1fr)}.showcase{padding:45px 38px 0}.fc1{left:0}.fc2{right:0}}@media(max-width:640px){.container{width:min(100% - 34px,1180px)}header{height:70px}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#fbf9f4;padding:25px;box-shadow:0 15px 20px #0000000a;flex-direction:column;align-items:start}.navlinks.open{display:flex}.menu-toggle{display:block}.nav>.button{display:none}.hero{padding:35px 0 65px}.hero h1{font-size:51px}.hero p{font-size:15px}.hero-visual{min-height:370px}.hero-image{height:345px}.float-card{transform:scale(.85);transform-origin:center}.fc1{bottom:7%;left:-4%}.fc2{top:12%;right:-4%}.trust{font-size:9px;flex-wrap:wrap}.section{padding:70px 0}.features,.stories,.steps{grid-template-columns:1fr}.feature{min-height:auto}.showcase{display:block;padding:37px 25px 0;border-radius:25px}.phone-wrap{height:400px;margin-top:25px}.phone{transform:rotate(3deg) scale(.86);transform-origin:bottom center}.story{min-height:290px}.foot{display:block}.footlinks{margin-top:25px;flex-wrap:wrap}.cta{padding:65px 22px}.cta:before,.cta:after{font-size:80px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.float-card{animation:none}.reveal{opacity:1;transform:none;transition:none}*{transition-duration:.01ms!important}}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/DMSans-latin-f71cbe2c.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/DMSans-latin-ext-7477c839.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF}
+@font-face{font-family:Fraunces;font-style:normal;font-weight:500 700;font-display:swap;src:url(/assets/fonts/Fraunces-latin-9bf2a442.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Fraunces;font-style:normal;font-weight:500 700;font-display:swap;src:url(/assets/fonts/Fraunces-latin-ext-fa7580ac.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF}
 
-/* Storkino illustrated editorial system — decorative enhancements */
-.ornamented{position:relative;isolation:isolate;overflow:hidden}.ornamented>.container{position:relative;z-index:1}.ambient{position:absolute;z-index:-1;pointer-events:none;width:580px;height:580px;border-radius:50%;filter:blur(65px);opacity:.45}.ambient-peach{background:#ffe3d4;top:8%;right:-360px}.ambient-blue{background:#dce6ff;bottom:0;left:-350px}.section-star{position:absolute;color:#e8a579;opacity:.65;font-size:48px;pointer-events:none;animation:twinkle 6s ease-in-out infinite}.star-left{left:3%;top:15%}.star-right{right:4%;bottom:12%;animation-delay:-2s}@keyframes twinkle{50%{opacity:.25;transform:rotate(20deg) scale(.85)}}
-.features{align-items:stretch}.feature{padding:0 0 25px;overflow:hidden;position:relative;min-height:0}.feature-art{height:165px;overflow:hidden;position:relative;background:#f4eee8}.feature-art img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}.feature:hover .feature-art img{transform:scale(1.075)}.feature .ico{position:relative;z-index:1;margin:-28px 0 15px 24px;width:52px;height:52px;border:4px solid white;border-radius:17px;box-shadow:0 7px 20px #17263812}.feature h3,.feature p{margin-left:25px;margin-right:25px}.feature p{margin-top:10px}.features-section .section-head{position:relative}
-.showcase{position:relative;box-shadow:0 28px 70px #4267df14}.showcase:before{content:'✳';position:absolute;right:7%;top:6%;font-size:54px;color:#ffba91;opacity:.7}.showcase:after{content:'';position:absolute;left:-60px;bottom:-100px;width:260px;height:260px;border:1px solid #fff9;border-radius:50%;pointer-events:none}
-.memory-section .story{box-shadow:0 18px 45px #192b4417;transition:transform .3s,box-shadow .3s}.memory-section .story:hover{transform:translateY(-7px);box-shadow:0 25px 60px #192b4425}.memory-ribbon{margin-top:37px;display:flex;justify-content:center;align-items:center;gap:20px;flex-wrap:wrap;color:#738093;font-size:13px;font-weight:700;letter-spacing:.035em}.memory-ribbon span{color:#edab8a;font-size:20px}
-.steps{gap:23px}.step{border:1px solid var(--line);background:#fff;border-radius:24px;padding:0 0 24px;overflow:hidden;box-shadow:0 10px 32px #17263809;transition:transform .3s}.step:hover{transform:translateY(-6px)}.step-art{width:100%;height:190px;object-fit:cover;display:block;margin-bottom:22px}.step .num,.step h3,.step p{margin-left:24px;margin-right:24px}.step .num{display:block}.step h3{margin-top:12px}
-.cta{min-height:470px;display:flex;flex-direction:column;justify-content:center;align-items:center;isolation:isolate;padding-left:270px;padding-right:60px;text-align:left}.cta>*:not(.cta-stork):not(.cta-orbit){position:relative;z-index:1}.cta h2,.cta p{margin-left:0;margin-right:0}.cta-stork{position:absolute;left:4%;top:50%;transform:translateY(-50%) rotate(-6deg);width:250px;height:310px;object-fit:cover;border-radius:46% 46% 36% 36%;box-shadow:0 18px 45px #0004;z-index:1}.cta-orbit{position:absolute;left:-120px;top:-110px;width:550px;height:550px;border:1px solid #ffffff2b;border-radius:50%;pointer-events:none}.cta:before{left:42%;top:8%;font-size:65px}.cta:after{right:4%;bottom:0;font-size:85px}
-.faq-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}.faq-illustration{position:relative}.faq-illustration img{width:100%;max-height:450px;object-fit:cover;border-radius:43% 43% 28px 28px;box-shadow:var(--shadow)}.faq-note{position:absolute;bottom:18px;left:16px;right:16px;background:#fffffff0;padding:14px;border-radius:14px;font-size:12px;text-align:center;font-weight:700;color:#50607a}.faq{width:100%}.faq details:first-child{border-top:1px solid var(--line)}
-footer{position:relative;background:#f4f0e9;margin-top:65px;overflow:hidden}.footer-waves{position:absolute;top:-70px;right:-50px;width:370px;height:220px;border:1px solid #e3d8c9;border-radius:50%;transform:rotate(-17deg);pointer-events:none}.logo-mark{background:#e6ebff}.feature:focus-within,.story:focus-within{outline:2px solid var(--blue)}
-@media(max-width:900px){.cta{padding:65px 35px 65px 230px}.cta-stork{width:190px;height:265px;left:20px}.faq-layout{gap:28px}}
-@media(max-width:640px){.feature-art{height:145px}.section-star{font-size:28px}.star-left{left:1%}.star-right{right:1%}.steps{grid-template-columns:1fr}.step-art{height:210px}.cta{padding:255px 25px 45px;text-align:center;min-height:0}.cta-stork{width:190px;height:210px;left:50%;top:25px;transform:translateX(-50%) rotate(-5deg)}.cta h2,.cta p{margin-left:auto;margin-right:auto}.faq-layout{grid-template-columns:1fr}.faq-illustration{max-width:360px;margin:auto}.faq-illustration img{max-height:250px}.memory-ribbon{gap:10px;font-size:11px}.feature h3,.feature p{margin-left:20px;margin-right:20px}}
-@media(prefers-reduced-motion:reduce){.section-star,.feature-art img,.step,.memory-section .story{animation:none!important;transition:none!important}}
-.stork-logo-icon{width:43px;height:43px;display:inline-flex;align-items:center;justify-content:center;flex:none;transition:transform .35s cubic-bezier(.2,.8,.2,1)}.stork-logo-icon svg{width:100%;height:100%;display:block;filter:drop-shadow(0 3px 6px rgba(35,55,90,.09))}.logo:hover .stork-logo-icon{transform:rotate(-7deg) translateY(-2px)}@media(max-width:600px){.stork-logo-icon{width:38px;height:38px}}
-/* ===== Motion layer (added) ===== */
-.skip{position:fixed;left:12px;top:8px;z-index:100;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;transform:translateY(-300%);opacity:0;pointer-events:none}.skip:focus{transform:none;opacity:1;pointer-events:auto}
-:focus-visible{outline:3px solid #8aa2ff;outline-offset:3px;border-radius:8px}
-#progress{position:fixed;left:0;top:0;height:3px;width:100%;z-index:60;background:linear-gradient(90deg,#4267df,#f18b70);transform-origin:left;transform:scaleX(var(--p,0));pointer-events:none}
-html{scroll-padding-top:84px}
-body{transition:background-color 1s ease}
-header{position:sticky;top:0;z-index:50;transition:height .35s ease,background-color .35s ease,box-shadow .35s ease,backdrop-filter .35s}
-header.scrolled{height:66px;background:rgba(251,249,244,.82);-webkit-backdrop-filter:saturate(1.5) blur(14px);backdrop-filter:saturate(1.5) blur(14px);box-shadow:0 1px 0 var(--line)}
-.logo-mark,.stork-logo-icon{transition:transform .5s cubic-bezier(.3,1.6,.5,1)}.logo:hover .stork-logo-icon{transform:rotate(-8deg) scale(1.08)}
-.navlinks a{position:relative}.navlinks a:after{content:'';position:absolute;left:0;bottom:-7px;height:2px;width:100%;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
-.navlinks a:hover:after,.navlinks a.active:after{transform:scaleX(1)}.navlinks a.active{color:var(--blue)}
-@media(max-width:900px){.navlinks{transition:opacity .3s,transform .3s}.navlinks:not(.open){opacity:0;transform:translateY(-8px);pointer-events:none}.navlinks.open{opacity:1;transform:none}}
-/* intro */
-@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-@keyframes dropin{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
-@keyframes heroin{from{opacity:0;transform:scale(.92) translateY(18px)}to{opacity:1;transform:none}}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes shimmer{to{background-position:300% 0}}
-@keyframes pop{from{opacity:0;transform:scale(.7) translateY(10px)}to{opacity:1;transform:none}}
-@keyframes faqin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
-@keyframes marquee{to{transform:translateX(-50%)}}
-.js header .container{animation:dropin .8s cubic-bezier(.2,.7,.2,1) both}
-.hero .reveal{opacity:1;transform:none;transition:none}
-.js .hero-copy>*{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
-.js .hero-copy>:nth-child(1){animation-delay:.15s}.js .hero-copy>:nth-child(2){animation-delay:.28s}.js .hero-copy>:nth-child(3){animation-delay:.42s}.js .hero-copy>:nth-child(4){animation-delay:.56s}.js .hero-copy>:nth-child(5){animation-delay:.7s}
-.hero h1 em{background:linear-gradient(100deg,#4267df,#7b5cf0,#f18b70,#4267df);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 9s linear infinite}
-.js .hero-image{animation:heroin 1.3s cubic-bezier(.2,.7,.2,1) .2s both;translate:calc(var(--px,0)*16px) calc(var(--py,0)*11px);transition:translate .25s ease-out}
-.float-card{animation:bob 6.5s ease-in-out infinite}.fc2{animation-delay:-3.2s;animation-duration:7.5s}
-.orbit{animation:spin 90s linear infinite}.sparkle{transition:translate .3s ease-out;translate:calc(var(--px,0)*-22px) calc(var(--py,0)*-16px)}
-/* reveal upgrade */
-.reveal{transform:translateY(34px) scale(.985);filter:blur(5px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s}
-.reveal.visible{filter:none;transform:none}
-.features .feature:nth-child(3n+2){transition-delay:.09s}.features .feature:nth-child(3n){transition-delay:.18s}
-.stories .story:nth-child(2){transition-delay:.12s}.steps .step:nth-child(2){transition-delay:.12s}.steps .step:nth-child(3){transition-delay:.24s}
-.section-head h2{background:linear-gradient(var(--ink),var(--ink)) 0 100%/0 0 no-repeat}
-/* cards */
-.feature,.story,.step{transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,filter .9s}
-.feature.visible:hover,.story.visible:hover,.step.visible:hover{transform:translateY(-9px);box-shadow:0 28px 70px rgba(25,37,51,.14)}
-.feature-art img,.story img,.step-art{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.feature:hover .feature-art img,.story:hover img{transform:scale(1.07)}.step:hover .step-art{transform:translateY(-6px) rotate(-2deg)}
-.feature .ico{transition:transform .6s cubic-bezier(.3,1.6,.5,1)}.feature:hover .ico{transform:rotate(-14deg) scale(1.18)}
-.button{position:relative;overflow:hidden}.button:active{transform:translateY(-1px) scale(.98)}
-.button:after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}.button:hover:after{transform:translateX(120%)}
-/* phone */
-.phone{transition:transform 1.2s cubic-bezier(.2,.7,.2,1),opacity 1s}
-.js .showcase:not(.visible) .phone{transform:perspective(1300px) rotateY(-16deg) rotateX(7deg) translateY(46px) scale(.96);opacity:.25}
-.showcase.visible .phone{transform:perspective(1300px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg))}
-.showcase.visible .phone-tile{animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}
-.showcase.visible .phone-tile:nth-child(1){animation-delay:.5s}.showcase.visible .phone-tile:nth-child(2){animation-delay:.65s}.showcase.visible .phone-tile:nth-child(3){animation-delay:.8s}
-/* marquee ribbon */
-.memory-ribbon{overflow:hidden;white-space:nowrap}.memory-ribbon .track{display:inline-flex;gap:28px;animation:marquee 32s linear infinite;will-change:transform}.memory-ribbon:hover .track{animation-play-state:paused}
-/* cta + faq */
-.cta-stork{animation:bob 8s ease-in-out infinite}.cta-orbit{animation:spin 70s linear infinite}
-details[open] p{animation:faqin .4s ease both}details{transition:background-color .3s}summary{cursor:pointer}
-/* lazy image fade */
-img[loading=lazy]{opacity:0;transition:opacity .8s ease}img[loading=lazy].loaded{opacity:1}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1!important;transform:none!important;filter:none!important}img[loading=lazy]{opacity:1!important}.js .showcase .phone{transform:none!important;opacity:1!important}.hero h1 em{color:var(--blue);background:none}}
-/* ===== all features ===== */
-.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:6px 0 28px}
-.tab{border:1px solid var(--line);background:#fff;color:#4c5968;padding:11px 18px;border-radius:100px;font-weight:700;font-size:14px;transition:background .25s,color .25s,transform .25s,box-shadow .25s}
-.tab:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(25,37,51,.08)}.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.tabpanels{max-width:980px;margin:auto}.tabpanel[hidden]{display:none}.tabpanel.on{animation:faqin .5s cubic-bezier(.2,.7,.2,1) both}
-.flist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.flist li{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 22px 18px;display:grid;gap:6px;box-shadow:0 10px 30px rgba(25,37,51,.05);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
-.flist li:hover{transform:translateY(-4px);box-shadow:0 18px 44px rgba(25,37,51,.1)}
-.flist b{font-family:Fraunces,Georgia,serif;font-size:19px;letter-spacing:-.02em}.flist span{font-size:14px;line-height:1.65;color:var(--muted)}
-.tabpanel.on .flist li{animation:rise .6s cubic-bezier(.2,.7,.2,1) both}.tabpanel.on .flist li:nth-child(2){animation-delay:.05s}.tabpanel.on .flist li:nth-child(3){animation-delay:.1s}.tabpanel.on .flist li:nth-child(4){animation-delay:.15s}.tabpanel.on .flist li:nth-child(5){animation-delay:.2s}.tabpanel.on .flist li:nth-child(6){animation-delay:.25s}.tabpanel.on .flist li:nth-child(n+7){animation-delay:.3s}
-.tag{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:100px;justify-self:start;margin-top:4px}
-.tag.free{background:#e8f3ea;color:#2f6b43}.tag.premium{background:#eef0ff;color:#3a4fb4}.tag.soon{background:#fff0e5;color:#b45f3a}
-.allf-note{max-width:760px;margin:26px auto 0;text-align:center;font-size:13px;line-height:1.7;color:#7b8794}
-@media(max-width:760px){.flist{grid-template-columns:1fr}.tabs{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding-bottom:6px;-webkit-overflow-scrolling:touch}.tab{white-space:nowrap}}
-/* story cards: art on top, copy below (no text over artwork) */
-.story{display:flex;flex-direction:column;min-height:0;background:#fff;border:1px solid var(--line)}
-.story:after{display:none}
-.story img{position:relative;inset:auto;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 40%}
-.story-content{position:relative;bottom:auto;padding:22px 28px 28px;color:var(--ink)}
-.story-content h3{font-size:28px;margin:10px 0 8px}
-.story-content p{color:var(--muted);font-size:14px;line-height:1.75;max-width:none}
-.story-tag{color:var(--coral)}
-/* mobile showcase: the phone sits below the copy, never over the button */
-@media(max-width:760px){.showcase .phone-wrap{height:auto;margin-top:34px;padding-bottom:0}.showcase .button{position:relative;z-index:2}}
-/* language switcher */
-.langs{display:flex;align-items:center;gap:2px;margin:0 6px 0 14px}
-.langs a{font-size:12px;font-weight:700;letter-spacing:.05em;color:var(--muted);padding:6px 7px;border-radius:9px;text-decoration:none;transition:color .2s,background .2s}
-.langs a:hover{color:var(--ink);background:#f1efe9}
-.langs a[aria-current]{color:var(--blue);background:#eef0ff}
-.langs a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-@media(max-width:760px){.langs{margin:0 4px 0 auto}.langs a{padding:6px 4px;font-size:11px}}
+/* Brand tokens from site/landing/index.html; secondary text uses the 1.1 AA value (docs/design/tokens-1.1.md). */
+:root{
+  --ink:#172638;--text2:#545c64;--cream:#fbf9f4;--paper:#fff;--blue:#4267df;--blue-wash:#e6ebff;
+  --coral:#f18b70;--peach:#fde9de;--sleep:#eceafc;--feed:#ffefe2;--line:#e9e6df;
+  --r-card:24px;--r-pill:999px;--shadow:0 22px 60px rgba(23,38,56,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.03em;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:16px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px}.skip:focus{top:8px}
 
+header{position:sticky;top:0;z-index:10;background:rgba(251,249,244,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:23px;letter-spacing:-.04em;text-decoration:none}
+.logo svg{width:38px;height:38px}
+.links{display:flex;gap:28px;font-size:15px;font-weight:600;color:var(--text2)}
+.links a{text-decoration:none}.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:var(--r-pill);font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;transition:transform .2s cubic-bezier(.2,.8,.2,1),background-color .2s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--blue);color:#fff}.btn-primary:hover{background:#3a5bd0}
+.btn-ghost{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line);background:var(--paper)}.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px #cfcabe}
+.nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+
+.hero{padding:40px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.status{display:inline-block;font-size:14px;font-weight:600;color:#3451b8;background:var(--blue-wash);padding:6px 14px;border-radius:var(--r-pill);margin-bottom:22px}
+.hero h1{font-size:clamp(40px,4.4vw,64px);line-height:1.04}
+.hero .lede{font-size:19px;color:var(--text2);max-width:30ch;margin:22px 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.stage{position:relative;padding-left:22%}
+.stage .art{border-radius:32px;aspect-ratio:1/1.1;object-fit:cover;object-position:62% 50%;width:100%}
+.phone{position:absolute;left:0;bottom:-32px;width:min(42%,224px);border-radius:34px;border:7px solid var(--ink);background:var(--ink);box-shadow:var(--shadow);overflow:hidden}
+.phone img,.shot img{border-radius:27px}
+
+section{padding:88px 0}
+.head{max-width:640px;margin-bottom:44px}
+.head h2{font-size:clamp(32px,3.8vw,48px);line-height:1.08}
+.head p{color:var(--text2);margin-top:16px;max-width:58ch}
+
+/* Daily bento: 4 items, 4 cells */
+.bento{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px}
+.cell{border-radius:var(--r-card);padding:30px;background:var(--paper);border:1px solid var(--line)}
+.cell h3{font-size:24px;line-height:1.15;margin-bottom:10px}
+.cell p{color:var(--text2);font-size:16px}
+.cell.log{grid-row:span 2;background:var(--feed);border-color:transparent;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.log .big{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(30px,3vw,40px);line-height:1.08;letter-spacing:-.03em;color:var(--ink)}
+.log ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-weight:600}
+.log li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid rgba(23,38,56,.1);padding-top:10px}
+.log li span{color:var(--text2);font-weight:400;text-align:right}
+.cell.sounds{grid-column:span 2;background:var(--sleep);border-color:transparent}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 14px;padding:0;list-style:none}
+.chips li{background:rgba(255,255,255,.8);padding:7px 14px;border-radius:var(--r-pill);font-size:15px;font-weight:600}
+.cell .note{font-size:14px;margin-top:6px}
+
+.growth{background:var(--paper);border-block:1px solid var(--line)}
+.growth-grid{display:grid;grid-template-columns:1fr 300px;gap:64px;align-items:start}
+.facts{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px;max-width:60ch}
+.facts li{padding-left:22px;position:relative;color:var(--text2)}
+.facts li b{color:var(--ink);font-weight:600}
+.facts li:before{content:'';position:absolute;left:0;top:.75em;width:10px;height:2px;background:var(--coral)}
+.shot{border-radius:34px;border:7px solid var(--ink);background:var(--ink);box-shadow:var(--shadow);overflow:hidden}
+/* The signature element: the app's real 10 stages as one rail, birth to school start. */
+.rail{margin:56px 0 0;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));list-style:none;padding:0;position:relative}
+.rail:before{content:'';position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.rail li{position:relative;padding:30px 10px 0 0;font-size:14px;line-height:1.35}
+.rail li:before{content:'';position:absolute;left:0;top:2px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:2px solid #c9c4b8}
+.rail .age{display:block;font-weight:700;color:var(--ink);margin-bottom:4px}
+.rail .name{color:var(--text2)}
+.rail .now:before{background:var(--coral);border-color:var(--coral);box-shadow:0 0 0 6px rgba(241,139,112,.22)}
+.rail .now .age{color:#b23f29}
+.free{margin-top:30px;font-size:15px;color:var(--text2)}
+
+.care{background:var(--peach)}
+.care-grid{display:grid;grid-template-columns:300px 1fr;gap:72px;align-items:center}
+.care dl{margin:0;display:grid;gap:26px}
+.care dt{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:22px;letter-spacing:-.02em}
+.care dd{margin:6px 0 0;color:var(--text2);max-width:52ch}
+.care .head{margin-bottom:34px}
+
+.privacy-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin:0}
+.privacy-grid div{border-top:1px solid var(--line);padding:22px 0 28px}
+.privacy-grid dt{font-weight:700;font-size:18px}
+.privacy-grid dd{margin:6px 0 0;color:var(--text2)}
+
+.sources{padding-top:0}
+.sources h2{font-size:26px;margin-bottom:10px}
+.sources p{color:var(--text2);max-width:60ch}
+.orgs{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.orgs li{border:1px solid var(--line);background:var(--paper);border-radius:var(--r-pill);padding:8px 16px;font-size:15px;font-weight:600}
+
+.faq{background:var(--paper);border-block:1px solid var(--line)}
+.faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:64px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:22px 40px 22px 0;font-weight:700;font-size:18px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';position:absolute;right:4px;top:16px;font-size:26px;font-weight:400;color:var(--blue);transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+details[open] summary:after{transform:rotate(45deg)}
+details p{padding:0 0 24px;color:var(--text2);max-width:62ch}
+
+.closing{text-align:center;padding:96px 0 64px}
+.closing img{width:min(360px,80%);margin:0 auto 28px;border-radius:28px}
+.closing h2{font-size:clamp(32px,4vw,52px);line-height:1.08;margin-bottom:28px}
+footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:15px;color:var(--text2)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot nav{display:flex;gap:22px}
+.disclaimer{margin-top:22px;font-size:14px;max-width:80ch}
+
+/* One orchestrated load moment in the hero; nothing else moves on its own. */
+@media (prefers-reduced-motion:no-preference){
+  .hero .reveal{opacity:0;transform:translateY(14px);animation:rise .8s cubic-bezier(.16,1,.3,1) forwards;animation-delay:calc(var(--i)*90ms)}
+  .phone{animation:lift 1s .35s cubic-bezier(.16,1,.3,1) both}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @keyframes lift{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+}
+
+@media (max-width:900px){
+  .links{display:none}
+  .hero{padding:20px 0 72px}
+  .hero-grid,.growth-grid,.care-grid,.faq-grid{grid-template-columns:1fr;gap:40px}
+  .hero .lede{max-width:none}
+  .stage{padding-left:0}
+  .stage .art{aspect-ratio:4/3.4}
+  .phone{width:44%;left:auto;right:6%;bottom:-48px}
+  section{padding:64px 0}
+  .bento{grid-template-columns:1fr}
+  .cell.log{grid-row:auto}.cell.sounds{grid-column:auto}
+  .growth-grid .shot,.care-grid .shot{width:min(280px,80%);margin-inline:auto}
+  .care-grid .shot{order:2}
+  .rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+  .rail:before{right:auto;width:1320px}
+  .rail li{flex:0 0 132px;scroll-snap-align:start}
+  .privacy-grid{grid-template-columns:1fr}
+  .ctas .btn{flex:1 1 auto}
+}
+.langs{display:flex;gap:2px}
+.langs a{display:inline-flex;align-items:center;min-height:32px;padding:0 7px;border-radius:8px;font-size:13px;font-weight:700;color:var(--text2);text-decoration:none}
+.langs a:hover{color:var(--ink)}
+.langs a[aria-current]{color:var(--ink);background:var(--blue-wash)}
+.nav-end{display:flex;align-items:center;gap:14px}
+@media (max-width:1080px){.links{display:none}}
+@media (max-width:640px){.nav .btn{display:none}.nav{gap:12px}}
 </style>
-<script>(function(){var k='storkino-lang',L=["en", "tr", "de", "fr", "es"];document.querySelectorAll('.langs a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem(k,a.dataset.lang)}catch(e){}})});var s=null;try{s=localStorage.getItem(k)}catch(e){}var b=(navigator.language||'').slice(0,2).toLowerCase();var t=s||b;if(t&&t!==L[0]&&L.indexOf(t)>0&&location.pathname==='/')location.replace('/'+t+'/');})();</script>
+<script>(function(){var k='storkino-lang';document.querySelectorAll('.langs a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem(k,a.dataset.lang)}catch(e){}})});})();</script>
 </head>
-<body><a class="skip" href="#features">Skip to content</a><div id="progress" aria-hidden="true"></div>
-<header><div class="container nav"><a href="#top" class="logo" aria-label="Storkino home"><span class="stork-logo-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img"><defs><linearGradient id="storkBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf3ff"/><stop offset="1" stop-color="#fff0e5"/></linearGradient></defs><rect x="1" y="1" width="62" height="62" rx="19" fill="url(#storkBg)"/><path d="M24 40c-4-5-5-11-2-16 3-5 9-7 15-5 5 2 7 7 6 12-1 5-6 9-13 10" fill="#fff" stroke="#172638" stroke-width="2.2" stroke-linecap="round"/><path d="M22 35c-5-2-8-7-8-13 7 2 12 6 15 13" fill="#253a58"/><path d="M28 39c2 5 7 8 13 8 2-5 1-10-3-14" fill="#253a58"/><path d="M39 21c2-6 6-9 10-8-1 5-3 9-8 12" fill="#fff" stroke="#172638" stroke-width="2.2" stroke-linejoin="round"/><path d="M47 16l14 3-15 4" fill="#f38a69" stroke="#d96b4c" stroke-width="1.3" stroke-linejoin="round"/><circle cx="44" cy="16.5" r="1.55" fill="#172638"/><path d="M27 41l-2 11m8-11 1 11m-12 0h7m2 0h7" fill="none" stroke="#ed8b65" stroke-width="2.3" stroke-linecap="round"/><path d="M11 13l1.2 3.5 3.5 1.2-3.5 1.2-1.2 3.5-1.2-3.5-3.5-1.2 3.5-1.2z" fill="#e5b660"/></svg></span>storkino<span style="color:#f18b70">.</span></a><nav id="navlinks" class="navlinks" aria-label="Main menu"><a href="#features">Features</a><a href="#all">All features</a><a href="#experience">How it works</a><a href="#memories">Memories</a><a href="#faq">FAQ</a></nav><a class="button primary" href="mailto:hello@storkino.com?subject=Storkino%20early%20access%20request">Early access <span aria-hidden="true">↗</span></a><nav class="langs" aria-label="Language"><a href="/" lang="en" hreflang="en" data-lang="en" aria-current="true">EN</a><a href="/tr/" lang="tr" hreflang="tr" data-lang="tr">TR</a><a href="/de/" lang="de" hreflang="de" data-lang="de">DE</a><a href="/fr/" lang="fr" hreflang="fr" data-lang="fr">FR</a><a href="/es/" lang="es" hreflang="es" data-lang="es">ES</a></nav><button class="menu-toggle" aria-label="Open menu" aria-controls="navlinks" aria-expanded="false">☰</button></div></header>
-<main id="top"><section class="hero"><div class="container hero-grid"><div class="hero-copy reveal"><span class="eyebrow">With you every step of the way</span><h1>Small moments.<br><em>Big</em> stories.</h1><p>From your baby's first sleep to their first smile to every moment you share as a family — Storkino simplifies care so you have more time for the moments that matter.</p><div class="actions"><a class="button primary" href="#features">Discover Storkino <span>↗</span></a><a class="button light" href="#memories">See our story <span>→</span></a></div><div class="micro">✦ iPhone first · Coming soon</div></div><div class="hero-visual reveal"><div class="orbit"></div><span class="sparkle s1">✳</span><img class="hero-image" src="/assets/hero.webp" width="1500" height="1000" alt="Storkino stork flying with baby at warm sunset"><span class="sparkle s2">✦</span><div class="float-card fc1"><span class="bubble">☾</span><div><strong>Good night, little star</strong><small>Sleep log is ready</small></div></div><div class="float-card fc2"><span class="bubble">♡</span><div><strong>First smile!</strong><small>New memory added to your story</small></div></div></div></div></section>
-<div class="container trust"><span>To grow together</span><i></i><span>Thoughtfully designed</span><i></i><span>Family-centered</span><i></i><span>Every moment matters</span></div>
-<section id="features" class="section ornamented features-section"><div class="ambient ambient-peach" aria-hidden="true"></div><span class="section-star star-left" aria-hidden="true">✳</span><span class="section-star star-right" aria-hidden="true">✦</span><div class="container"><div class="section-head reveal"><span class="eyebrow">More than just a tracking app</span><h2>Brings together all the love <br>around a baby.</h2><p>Care routines, family coordination, and lifetime memories — all in one calm, clear experience.</p></div><div class="features"><article class="feature reveal"><div class="feature-art"><img src="/assets/feat-sleep.webp" width="900" height="1143" alt="" loading="lazy"></div><div class="ico">☾</div><h3>Sleep &amp; routine</h3><p>Track sleep, feeding, and diaper changes easily. See your day's flow at a glance.</p></article><article class="feature reveal"><div class="feature-art"><img src="/assets/feat-family.webp" width="900" height="753" alt="" loading="lazy"></div><div class="ico">♡</div><h3>Family care</h3><p>Share care notes and important milestones. Everyone stays part of the same story.</p></article><article class="feature reveal"><div class="feature-art"><img src="/assets/feat-insights.webp" width="900" height="882" alt="" loading="lazy"></div><div class="ico">✧</div><h3>Smart insights</h3><p>Turn daily logs into clear patterns. Treat estimates as helpful hints, not medical advice.</p></article><article class="feature reveal"><div class="feature-art"><img src="/assets/feat-health.webp" width="900" height="549" alt="" loading="lazy"></div><div class="ico">✿</div><h3>Health log</h3><p>Keep growth measurements, symptoms, and doctor's notes organized.</p></article><article class="feature reveal"><div class="feature-art"><img src="/assets/feat-letters.webp" width="900" height="786" alt="" loading="lazy"></div><div class="ico">✉</div><h3>Letters to the future</h3><p>A note you write today becomes the most special gift to open years from now.</p></article><article class="feature reveal"><div class="feature-art"><img src="/assets/feat-story.webp" width="900" height="596" alt="" loading="lazy"></div><div class="ico">▣</div><h3>Living story</h3><p>Photos, firsts, and small victories; a life album that grows richer as they do.</p></article></div></div></section>
-<section id="all" class="section ornamented allf"><span class="section-star star-left" aria-hidden="true">✦</span><div class="container">
-<div class="section-head reveal"><span class="eyebrow">Everything together</span><h2>All of Storkino's features.</h2><p>From daily care to health records, family coordination to lifetime memories. All in one app, all honest: estimates are labeled estimates, records are labeled records.</p></div>
-<div class="tabs reveal" role="tablist" aria-label="Feature groups">
-<button role="tab" aria-selected="true" aria-controls="tab-care" id="t-care" class="tab on">Daily care</button>
-<button role="tab" aria-selected="false" aria-controls="tab-smart" id="t-smart" class="tab">Smart and honest</button>
-<button role="tab" aria-selected="false" aria-controls="tab-health" id="t-health" class="tab">Health</button>
-<button role="tab" aria-selected="false" aria-controls="tab-family" id="t-family" class="tab">Family</button>
-<button role="tab" aria-selected="false" aria-controls="tab-memories" id="t-memories" class="tab">Memories</button>
-<button role="tab" aria-selected="false" aria-controls="tab-privacy" id="t-privacy" class="tab">Privacy</button></div>
-<div class="tabpanels">
-<div class="tabpanel on" role="tabpanel" id="tab-care" aria-labelledby="t-care"><ul class="flist">
-<li><b>Feeding</b><span>Breastfeeding, bottles, solids, and pumping. You enter duration and amount — anything you don't log isn't counted as zero.</span><i class="tag free">Free</i></li>
-<li><b>Sleep</b><span>Daytime and night sleep, sleep duration, and daily flow.</span><i class="tag free">Free</i></li>
-<li><b>Diaper</b><span>Wet, soiled, dry. Set your own daily goal if you want; non-judgmental progress bar.</span><i class="tag free">Free</i></li>
-<li><b>Activities</b><span>Tummy time, bath, potty training, play, outings, mood.</span><i class="tag free">Free</i></li>
-<li><b>Potty training view</b><span>Attempts and successes over 7 days. No calendar pressure, no norms or comparisons.</span><i class="tag free">Free</i></li>
-<li><b>Solids and allergen tracker</b><span>First introduction and last exposure for 9 common allergens. Never says 'safe' or 'unsafe'.</span><i class="tag free">Free</i></li>
-<li><b>Twins and multiple babies</b><span>Switch between babies, tap once to log for your twin together.</span><i class="tag free">Free</i></li>
-<li><b>Reminders</b><span>Local notifications on your phone, night mode. No server needed.</span><i class="tag free">Free up to 3</i></li></ul></div>
-<div class="tabpanel" role="tabpanel" id="tab-smart" aria-labelledby="t-smart" hidden><ul class="flist">
-<li><b>Now card</b><span>Latest feeding, sleep, diaper, pending meds, and milk in the fridge, at a glance. For dad, caregivers, and grandma.</span><i class="tag free">Free</i></li>
-<li><b>Sleep estimate</b><span>Windows based on age ranges and your own logs, always labeled 'estimate'. Never presented as fact.</span><i class="tag free">Free</i></li>
-<li><b>Estimate accuracy history</b><span>How accurate were the estimates? A strip of what hit and what didn't.</span><i class="tag free">Last 7 days free · 30 days with Premium</i></li>
-<li><b>Pattern Detective</b><span>'This week's afternoon naps were shorter than last week.' It doesn't say why, doesn't diagnose, just shows you how each number is calculated.</span><i class="tag free">Free</i></li>
-<li><b>Weekly report</b><span>Sleep, feeding, and diaper summary with a neutral comparison to last week. Share visually.</span><i class="tag free">Visual free, PDF Premium</i></li>
-<li><b>Growth trend</b><span>A neutral sentence between WHO percentile curves and your logged measurements.</span><i class="tag free">Free</i></li></ul></div>
-<div class="tabpanel" role="tabpanel" id="tab-health" aria-labelledby="t-health" hidden><ul class="flist">
-<li><b>Doctor Summary</b><span>You choose which sections to include, you set the date range. Records, calculations, and estimates are all separately labeled. Clean, ready-to-print PDF.</span><i class="tag premium">PDF Premium</i></li>
-<li><b>Emergency Card</b><span>Contacts, doctor, allergies, and first aid; offline and one-tap calling. One-page PDF for caregivers.</span><i class="tag free">Always free</i></li>
-<li><b>Medication interval protection</b><span>You enter the interval from the label: 'last dose 3h 10m ago'. It doesn't suggest doses, doesn't calculate. Just confirms before the next one.</span><i class="tag free">Always free</i></li>
-<li><b>Fever and symptoms</b><span>Measurements, symptoms, and sick mode in one flow.</span><i class="tag free">Free</i></li>
-<li><b>Growth chart</b><span>Weight, height, and head circumference against WHO curves.</span><i class="tag free">Free</i></li>
-<li><b>Vaccination and checkup schedules</b><span>Official schedules by country (TR, US, UK, DE, and others). The calendar is a guide, not a substitute for your doctor.</span><i class="tag free">Free</i></li></ul></div>
-<div class="tabpanel" role="tabpanel" id="tab-family" aria-labelledby="t-family" hidden><ul class="flist">
-<li><b>Night shift and handoff</b><span>Who's up, what was done? Handoff notes mean no one misses a thing.</span><i class="tag free">Free</i></li>
-<li><b>Screens for dad and caregivers</b><span>Dad, caregivers, and grandma see bottle and milk info, but not the nursing tracker.</span><i class="tag free">Free</i></li>
-<li><b>Caregiver mode</b><span>Timed, limited access: only the sections they need. When time's up, it locks. Your device approval is needed to exit.</span><i class="tag free">Free</i></li>
-<li><b>Milk storage</b><span>See stored milk in your fridge, pick the bottle when logging a feed.</span><i class="tag free">Free</i></li>
-<li><b>Family sync</b><span>End-to-end encrypted, optional. Our server only holds encrypted data.</span><i class="tag soon">Coming soon · 2+ people Premium</i></li></ul></div>
-<div class="tabpanel" role="tabpanel" id="tab-memories" aria-labelledby="t-memories" hidden><ul class="flist">
-<li><b>Firsts and memories</b><span>First smile, first steps, and little notes with photos.</span><i class="tag free">Free</i></li>
-<li><b>Time capsule</b><span>Write today, open years from now. Seal it, pick the opening date.</span><i class="tag free">Free</i></li>
-<li><b>Memory film</b><span>Create a scene-by-scene film from photos; share as MP4.</span><i class="tag free">Free</i></li>
-<li><b>One Year, One Book</b><span>Turn first-year memories into a print-ready PDF book. No print service — you take the PDF to your printer.</span><i class="tag free">PDF book</i></li>
-<li><b>Today, then</b><span>What was this day last month, last year? Turn it off if you want.</span><i class="tag free">Free</i></li>
-<li><b>Then &amp; Now and memory search</b><span>Swipe to compare two photos; search memories by word and date.</span><i class="tag free">Free</i></li></ul></div>
-<div class="tabpanel" role="tabpanel" id="tab-privacy" aria-labelledby="t-privacy" hidden><ul class="flist">
-<li><b>Your data on your phone</b><span>No account required. Records live on your device first, works offline.</span><i class="tag free">Always</i></li>
-<li><b>End-to-end encrypted sync</b><span>Turn on family sync and records are encrypted before they leave your phone.</span><i class="tag soon">Coming soon</i></li>
-<li><b>No ads, no tracking</b><span>No analytics package, ad network, or tracking.</span><i class="tag free">Always</i></li>
-<li><b>Your data, your call</b><span>Back up, export, or delete all your data (including family data on our server if you choose).</span><i class="tag free">Always</i></li>
-<li><b>App lock</b><span>Open with Face ID or password.</span><i class="tag free">Free</i></li>
-<li><b>Five languages</b><span>Turkish, English, German, French, and Spanish.</span><i class="tag free">Free</i></li></ul></div>
-</div>
-<p class="allf-note">Storkino is not a medical device and does not replace your doctor. It does not diagnose or recommend doses. In an emergency, call your local emergency number.</p>
-</div></section>
-<section id="experience" class="section ornamented" style="padding-top:25px"><span class="section-star star-right" aria-hidden="true">✳</span><div class="container"><div class="showcase reveal"><div><span class="eyebrow">Everything in its place</span><h2>One hand on your baby. <br>The other on Storkino.</h2><p>No exhausting menus. Today's key info, quick logs, and recent memories on one flowing screen. A calm interface built for real life.</p><a href="#how" class="button dark">How it works →</a></div><div class="phone-wrap"><div class="phone" aria-label="Storkino sample app screen"><div class="phone-inner"><div class="phone-top"><span>9:41</span><span>●●● ▰</span></div><h4>Good morning,<br>little star ☀</h4><div class="phone-hero"><img src="/assets/phone-hero.webp" width="392" height="359" alt="Stork illustration"><div><strong>Today's small miracle</strong><small>Every moment a memory</small></div></div><div class="phone-label">Quick log</div><div class="phone-tiles"><div class="phone-tile">☾<small>Sleep</small></div><div class="phone-tile">◉<small>Feeding</small></div><div class="phone-tile">♡<small>Diaper</small></div></div><div class="phone-label">Today's story</div><div style="background:#fff;border-radius:12px;padding:12px;font-size:10px;color:#6a7889">✦ Every small step, a big beginning.</div></div></div></div></div></div></section>
-<section id="memories" class="section ornamented memory-section"><div class="ambient ambient-blue" aria-hidden="true"></div><span class="section-star star-left" aria-hidden="true">✧</span><div class="container"><div class="section-head reveal"><span class="eyebrow">Storkino world of memories</span><h2>Time as they grow, <br>doesn't slip away.</h2><p>Care logs make today easier. Storkino's story world carries todays into tomorrows.</p></div><div class="stories"><article class="story reveal"><img src="/assets/story-film.webp" width="900" height="668" alt="Stork with memory film scene" loading="lazy"><div class="story-content"><span class="story-tag">Memory films</span><h3>One year, thousands of moments.</h3><p>A story from your best photos that you'll watch together someday.</p></div></article><article class="story reveal"><img src="/assets/story-book.webp" width="900" height="616" alt="Stork with memory book scene" loading="lazy"><div class="story-content"><span class="story-tag">Life album</span><h3>Keep it for a lifetime.</h3><p>First steps, little notes, and unforgettable moments in one place.</p></div></article></div><div class="memory-ribbon reveal"><span>✦</span> First smile <span>✳</span> First steps <span>✦</span> First birthday <span>✳</span> Infinite moments <span>✦</span></div></div></section>
-<section id="how" class="section" style="padding-top:15px"><div class="container"><div class="section-head reveal"><span class="eyebrow">Starting is simple</span><h2>Fits your life. <br>Doesn't change it.</h2></div><div class="steps"><div class="step reveal"><img class="step-art" src="/assets/step-1.webp" width="900" height="772" alt="" loading="lazy"><span class="num">01 / GET ACQUAINTED</span><h3>Build their tiny world.</h3><p>Create your baby's profile, pick the routines that matter to you.</p></div><div class="step reveal"><img class="step-art" src="/assets/step-2.webp" width="900" height="549" alt="" loading="lazy"><span class="num">02 / CARE TOGETHER</span><h3>Make your day easier.</h3><p>Track your day's flow with quick logs, share care duties.</p></div><div class="step reveal"><img class="step-art" src="/assets/step-3.webp" width="900" height="697" alt="" loading="lazy"><span class="num">03 / REMEMBER</span><h3>Grow your story.</h3><p>Log firsts and photos; build a treasure to open years from now.</p></div></div></div></section>
-<section class="section" style="padding-bottom:55px"><div class="container"><div class="cta reveal"><img class="cta-stork" src="/assets/cta-stork.webp" width="900" height="697" alt="Stork story illustration" loading="lazy"><span class="cta-orbit" aria-hidden="true"></span><span class="eyebrow" style="color:#eab09b">Coming soon</span><h2>They grow. <br>These moments stay with you.</h2><p>Be among the first on Storkino's journey. Get early access.</p><a class="button" href="mailto:hello@storkino.com?subject=Storkino%20early%20access%20request">Request early access ↗</a></div></div></section>
-<section id="faq" class="section ornamented faq-section"><span class="section-star star-right" aria-hidden="true">✳</span><div class="container"><div class="section-head reveal"><span class="eyebrow">Questions we hear</span><h2>Small questions, clear answers.</h2></div><div class="faq-layout"><div class="faq-illustration reveal"><img src="/assets/faq-stork.webp" width="900" height="596" alt="Storkino stork, watching over stories" loading="lazy"><span class="faq-note">Beside every question, inside every moment. ♡</span></div><div class="faq"><details><summary>What is Storkino?</summary><p>A mobile app that brings together tracking baby care, coordinating with family, and preserving special moments in one experience.</p></details><details><summary>Will it be on platforms other than iPhone?</summary><p>Storkino is being built for iPhone first. No timeline for Android yet; join the early access list to stay in the loop.</p></details><details><summary>Can family members use it together?</summary><p>Yes. You can share handoff notes and care info with family and caregivers. End-to-end encrypted family sync will be optional in the full release.</p></details><details><summary>Is my data safe?</summary><p>Records live on your phone. If you turn on family sync, records are encrypted before they leave; our server only holds encrypted data. No ads, no tracking. Details in our privacy policy.</p></details></div></div></div></section></main>
-<footer><div class="footer-waves" aria-hidden="true"></div><div class="container"><div class="foot"><div><a href="#top" class="logo"><span class="stork-logo-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img"><defs><linearGradient id="storkBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf3ff"/><stop offset="1" stop-color="#fff0e5"/></linearGradient></defs><rect x="1" y="1" width="62" height="62" rx="19" fill="url(#storkBg)"/><path d="M24 40c-4-5-5-11-2-16 3-5 9-7 15-5 5 2 7 7 6 12-1 5-6 9-13 10" fill="#fff" stroke="#172638" stroke-width="2.2" stroke-linecap="round"/><path d="M22 35c-5-2-8-7-8-13 7 2 12 6 15 13" fill="#253a58"/><path d="M28 39c2 5 7 8 13 8 2-5 1-10-3-14" fill="#253a58"/><path d="M39 21c2-6 6-9 10-8-1 5-3 9-8 12" fill="#fff" stroke="#172638" stroke-width="2.2" stroke-linejoin="round"/><path d="M47 16l14 3-15 4" fill="#f38a69" stroke="#d96b4c" stroke-width="1.3" stroke-linejoin="round"/><circle cx="44" cy="16.5" r="1.55" fill="#172638"/><path d="M27 41l-2 11m8-11 1 11m-12 0h7m2 0h7" fill="none" stroke="#ed8b65" stroke-width="2.3" stroke-linecap="round"/><path d="M11 13l1.2 3.5 3.5 1.2-3.5 1.2-1.2 3.5-1.2-3.5-3.5-1.2 3.5-1.2z" fill="#e5b660"/></svg></span>storkino<span style="color:#f18b70">.</span></a><p>To make small moments simpler, big stories safe.</p></div><div class="footlinks"><a href="#features">Features</a><a href="#memories">Memories</a><a href="#faq">FAQ</a><a href="mailto:hello@storkino.com">Contact</a><a href="/en/privacy.html">Privacy</a><a href="/en/terms.html">Terms</a><a href="/en/support.html">Support</a></div></div><div class="copyright">© <span id="year"></span> Storkino. Designed with care. · Coming soon</div></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();const toggle=document.querySelector('.menu-toggle'),nav=document.getElementById('navlinks');toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'}));if('IntersectionObserver'in window){const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');ob.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>ob.observe(e))}else document.querySelectorAll('.reveal').forEach(e=>e.classList.add('visible'));</script>
-<script>(function(){
-var d=document,root=d.documentElement;root.classList.add('js');
-var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-var header=d.querySelector('header'),bar=d.getElementById('progress');
-var ticking=false;
-function onScroll(){if(ticking)return;ticking=true;requestAnimationFrame(function(){
- var y=window.scrollY||0,max=Math.max(1,d.body.scrollHeight-innerHeight);
- if(bar)bar.style.setProperty('--p',Math.min(1,y/max).toFixed(4));
- if(header)header.classList.toggle('scrolled',y>14);ticking=false;});}
-addEventListener('scroll',onScroll,{passive:true});onScroll();
-/* lazy images fade in */
-d.querySelectorAll('img[loading=lazy]').forEach(function(i){
- if(i.complete)i.classList.add('loaded');else i.addEventListener('load',function(){i.classList.add('loaded')});});
-/* active nav link + background tint per section */
-var tints={features:'#fff7f1',experience:'#fbf9f4',memories:'#f3f6ff',how:'#fbf9f4',faq:'#fff9f3'};
-var links={};d.querySelectorAll('.navlinks a[href^="#"]').forEach(function(a){links[a.getAttribute('href').slice(1)]=a;});
-if('IntersectionObserver' in window){
- var so=new IntersectionObserver(function(es){es.forEach(function(e){
-  if(!e.isIntersecting)return;var id=e.target.id;
-  Object.keys(links).forEach(function(k){links[k].classList.toggle('active',k===id);});
-  if(tints[id])d.body.style.backgroundColor=tints[id];});},{rootMargin:'-45% 0px -50% 0px'});
- d.querySelectorAll('main section[id]').forEach(function(s){so.observe(s);});
- var top=d.querySelector('.hero');if(top){new IntersectionObserver(function(es){es.forEach(function(e){
-  if(e.isIntersecting){d.body.style.backgroundColor='';Object.keys(links).forEach(function(k){links[k].classList.remove('active');});}});},{threshold:.4}).observe(top);}
-}
-if(reduce)return;
-/* hero pointer parallax (fine pointers only) */
-var hv=d.querySelector('.hero-visual');
-if(hv&&matchMedia('(pointer:fine)').matches){
- var raf=0;hv.addEventListener('pointermove',function(e){var r=hv.getBoundingClientRect();
-  var px=((e.clientX-r.left)/r.width-.5)*2,py=((e.clientY-r.top)/r.height-.5)*2;
-  cancelAnimationFrame(raf);raf=requestAnimationFrame(function(){hv.style.setProperty('--px',px.toFixed(3));hv.style.setProperty('--py',py.toFixed(3));});});
- hv.addEventListener('pointerleave',function(){hv.style.setProperty('--px',0);hv.style.setProperty('--py',0);});
-}
-/* phone tilt following the pointer */
-var ph=d.querySelector('.phone-wrap');
-if(ph&&matchMedia('(pointer:fine)').matches){
- var showcase=d.querySelector('.showcase');
- ph.addEventListener('pointermove',function(e){var r=ph.getBoundingClientRect();
-  var x=((e.clientX-r.left)/r.width-.5),y=((e.clientY-r.top)/r.height-.5);
-  showcase.style.setProperty('--ry',(x*10).toFixed(2)+'deg');showcase.style.setProperty('--rx',(-y*8).toFixed(2)+'deg');});
- ph.addEventListener('pointerleave',function(){showcase.style.setProperty('--ry','0deg');showcase.style.setProperty('--rx','0deg');});
-}
-/* marquee: duplicate ribbon content once for a seamless loop */
-var rb=d.querySelector('.memory-ribbon');
-if(rb&&!rb.querySelector('.track')){var html=rb.innerHTML,t=d.createElement('span');t.className='track';t.setAttribute('aria-hidden','true');
- t.innerHTML=html+html;rb.setAttribute('aria-label',rb.textContent.replace(/\s+/g,' ').trim());rb.innerHTML='';rb.appendChild(t);}
-})();
-(function(){var tabs=document.querySelectorAll('.tab');if(!tabs.length)return;
-tabs.forEach(function(t){t.addEventListener('click',function(){
- tabs.forEach(function(o){var on=o===t;o.classList.toggle('on',on);o.setAttribute('aria-selected',on);var p=document.getElementById(o.getAttribute('aria-controls'));if(p){p.hidden=!on;p.classList.toggle('on',on);}});});
- t.addEventListener('keydown',function(e){var i=[].indexOf.call(tabs,t);if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();n.click();e.preventDefault();}});});})();
-</script></body></html>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Storkino home"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="storkBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf3ff"/><stop offset="1" stop-color="#fff0e5"/></linearGradient></defs><rect x="1" y="1" width="62" height="62" rx="19" fill="url(#storkBg)"/><path d="M24 40c-4-5-5-11-2-16 3-5 9-7 15-5 5 2 7 7 6 12-1 5-6 9-13 10" fill="#fff" stroke="#172638" stroke-width="2.2" stroke-linecap="round"/><path d="M22 35c-5-2-8-7-8-13 7 2 12 6 15 13" fill="#253a58"/><path d="M28 39c2 5 7 8 13 8 2-5 1-10-3-14" fill="#253a58"/><path d="M39 21c2-6 6-9 10-8-1 5-3 9-8 12" fill="#fff" stroke="#172638" stroke-width="2.2" stroke-linejoin="round"/><path d="M47 16l14 3-15 4" fill="#f38a69" stroke="#d96b4c" stroke-width="1.3" stroke-linejoin="round"/><circle cx="44" cy="16.5" r="1.55" fill="#172638"/><path d="M27 41l-2 11m8-11 1 11m-12 0h7m2 0h7" fill="none" stroke="#ed8b65" stroke-width="2.3" stroke-linecap="round"/><path d="M11 13l1.2 3.5 3.5 1.2-3.5 1.2-1.2 3.5-1.2-3.5-3.5-1.2 3.5-1.2z" fill="#e5b660"/></svg>storkino</a>
+    <nav class="links" aria-label="Main menu"><a href="#gun">Daily log</a><a href="#harita">Growth map</a><a href="#zor-anlar">Worrying moments</a><a href="#sss">FAQ</a></nav>
+    <div class="nav-end"><nav class="langs" aria-label="Language"><a href="/" lang="en" hreflang="en" data-lang="en" aria-current="true">EN</a><a href="/tr/" lang="tr" hreflang="tr" data-lang="tr">TR</a><a href="/de/" lang="de" hreflang="de" data-lang="de">DE</a><a href="/fr/" lang="fr" hreflang="fr" data-lang="fr">FR</a><a href="/es/" lang="es" hreflang="es" data-lang="es">ES</a></nav><a class="btn btn-primary" href="mailto:hello@storkino.com?subject=Storkino%20early%20access%20request">Request early access</a></div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="status reveal" style="--i:0">Coming soon to the App Store for iPhone</span>
+      <h1 class="reveal" style="--i:1">Small moments.<br>A big story.</h1>
+      <p class="lede reveal" style="--i:2">Log feeds, sleep and nappies in one tap. No account, no ads; your records stay on your iPhone.</p>
+      <div class="ctas reveal" style="--i:3">
+        <a class="btn btn-primary" href="mailto:hello@storkino.com?subject=Storkino%20early%20access%20request">Request early access</a>
+        <a class="btn btn-ghost" href="#gun">See the features</a>
+      </div>
+    </div>
+    <div class="stage">
+      <img class="art" src="/assets/hero.webp" srcset="/assets/hero-800.webp 800w, /assets/hero.webp 1500w" sizes="(max-width:900px) calc(100vw - 32px), 460px" width="1500" height="1000" alt="The Storkino stork flying with a baby at sunset">
+      <div class="phone"><img src="/assets/shots/en/today.webp" width="640" height="1391" alt="Storkino Today screen: feeding, sleep and nappy summaries with quick log buttons"></div>
+    </div>
+  </div>
+</section>
+
+<section id="gun">
+  <div class="wrap">
+    <div class="head">
+      <h2>One tap, even at 3 a.m.</h2>
+      <p>Logging takes a few seconds. The rest helps you see the whole day at a glance.</p>
+    </div>
+    <div class="bento">
+      <div class="cell log">
+        <p class="big">Feeds, sleep and nappies on one calm screen.</p>
+        <ul>
+          <li>Breast and bottle <span>duration, amount</span></li>
+          <li>Sleep <span>day and night</span></li>
+          <li>Nappies <span>wet, dirty</span></li>
+          <li>The whole day <span>one timeline</span></li>
+        </ul>
+      </div>
+      <div class="cell">
+        <h3>WHO growth charts</h3>
+        <p>Weight, length and head circumference, plotted on WHO charts.</p>
+      </div>
+      <div class="cell">
+        <h3>Reminders on your phone</h3>
+        <p>Notifications are scheduled on your device. Three reminders are free.</p>
+      </div>
+      <div class="cell sounds">
+        <h3>Sleep sounds</h3>
+        <ul class="chips" aria-label="Sounds">
+          <li>White noise</li><li>Pink noise</li><li>Brown noise</li><li>Rain-like</li><li>Heartbeat-like</li><li>Shush</li>
+        </ul>
+        <p>With a 15, 30 or 60 minute timer, or until you stop it.</p>
+        <p class="note">Keep the volume low and the device away from the cot (AAP).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="growth" id="harita">
+  <div class="wrap">
+    <div class="growth-grid">
+      <div>
+        <div class="head" style="margin-bottom:0">
+          <h2>From birth to starting school, stage by stage.</h2>
+          <p>The growth map explains what thinking, feelings, language and the body usually look like at your child's age, and why. No tests, no scores.</p>
+        </div>
+        <ul class="facts">
+          <li><b>Today changes with age.</b> A card for the current stage appears, and baby tiles step back as your child grows.</li>
+          <li><b>Try this week.</b> A short idea, plus signs worth asking a doctor about.</li>
+          <li><b>Take it to the doctor.</b> Add a question to your doctor brief in one tap.</li>
+          <li><b>Corrected age</b> for babies born early.</li>
+        </ul>
+      </div>
+      <div class="shot"><img src="/assets/shots/en/growth_map.webp" width="640" height="1391" loading="lazy" alt="Growth map screen: the 3-6 months stage, Smiles and reaching"></div>
+    </div>
+    <ol class="rail" aria-label="The 10 stages of the growth map">
+      <li><span class="age">0-3 months</span><span class="name">Getting to know you</span></li>
+      <li class="now" aria-current="step"><span class="age">3-6 months</span><span class="name">Smiles and reaching</span></li>
+      <li><span class="age">6-9 months</span><span class="name">Sitting and searching</span></li>
+      <li><span class="age">9-12 months</span><span class="name">Waving and first words</span></li>
+      <li><span class="age">12-18 months</span><span class="name">Walking and pointing</span></li>
+      <li><span class="age">18-24 months</span><span class="name">Two-word phrases</span></li>
+      <li><span class="age">2-3 years</span><span class="name">Pretend play and routines</span></li>
+      <li><span class="age">3-4 years</span><span class="name">Sharing and making friends</span></li>
+      <li><span class="age">4-5 years</span><span class="name">Curiosity and getting dressed</span></li>
+      <li><span class="age">5-7 years</span><span class="name">Starting school and reading</span></li>
+    </ol>
+    <p class="free">Your child's current stage is free. All stages and the topic guides come with Premium.</p>
+  </div>
+</section>
+
+<section class="care" id="zor-anlar">
+  <div class="wrap care-grid">
+    <div class="shot"><img src="/assets/shots/en/emergency.webp" width="640" height="1391" loading="lazy" alt="Emergency card: a button to call your country&#x27;s emergency number, and key contacts"></div>
+    <div>
+      <div class="head"><h2>When you're worried, the next step is ready.</h2></div>
+      <dl>
+        <div><dt>Emergency card</dt><dd>Allergies, medicines and contacts on one high-contrast screen. It opens without internet, and your country's emergency numbers are one tap away. Share the card as a PDF with a sitter.</dd></div>
+        <div><dt>17 common situations</dt><dd>For things like a cough, vomiting, nappy rash or teething: what to look out for and who to call in your country.</dd></div>
+        <div><dt>Information, not diagnosis</dt><dd>Storkino does not suggest doses and does not replace your doctor. If you're worried, talk to your doctor.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="gizlilik">
+  <div class="wrap">
+    <div class="head"><h2>Your records stay on your phone.</h2></div>
+    <dl class="privacy-grid">
+      <div><dt>No account</dt><dd>No login, email or password.</dd></div>
+      <div><dt>Care records encrypted on the device</dt><dd>Care records are stored encrypted on your iPhone.</dd></div>
+      <div><dt>No ads, no trackers</dt><dd>No analytics SDK, no ad network, no selling of data.</dd></div>
+      <div><dt>No location request</dt><dd>Your country comes from the time zone and region setting; 31 countries are recognised.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sources" aria-labelledby="kaynak-h">
+  <div class="wrap">
+    <h2 id="kaynak-h">Where the guidance comes from</h2>
+    <p>Every guide in the app shows its source. The main ones:</p>
+    <ul class="orgs">
+      <li>WHO</li><li>UNICEF</li><li>AAP</li><li>CDC</li><li>NHS</li><li>NICE</li><li>NSPCC</li><li>Turkish Ministry of Health</li><li>DGKJ</li><li>AEP</li><li>American Academy of Sleep Medicine</li><li>Harvard Center on the Developing Child</li>
+    </ul>
+  </div>
+</section>
+
+<section class="faq" id="sss">
+  <div class="wrap faq-grid">
+    <div class="head"><h2>Frequently asked questions</h2></div>
+    <div>
+      <details open><summary>Do I need an account?</summary><p>No. Storkino needs no login. Your records stay on your iPhone and it works offline.</p></details>
+      <details><summary>Is it free?</summary><p>Daily logging, care guides, the emergency card and your child's current growth stage are free. Premium unlocks all stages, PDF reports such as the doctor brief, sleep history older than 7 days and more than three reminders. It is monthly, yearly or a one-off purchase, paid through Apple.</p></details>
+      <details><summary>Can my family use it too?</summary><p>The first version runs on one phone; sharing between phones comes in a later version.</p></details>
+      <details><summary>Will there be an Android version?</summary><p>Storkino is being built for iPhone first. There is no Android timeline yet.</p></details>
+      <details><summary>Which countries does it work in?</summary><p>31 countries are recognised from your phone's time zone and region setting; no location is requested. Official vaccine schedules cover Türkiye, the US, the UK and Germany; elsewhere the app names the official source.</p></details>
+      <details><summary>Does Storkino diagnose?</summary><p>No. Storkino is a logging and guidance app; it does not diagnose, does not suggest doses and does not replace your doctor. In an emergency, call your local emergency number.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <img src="/assets/cta-stork.webp" width="900" height="697" loading="lazy" alt="">
+    <h2>They grow up.<br>These moments stay with you.</h2>
+    <a class="btn btn-primary" href="mailto:hello@storkino.com?subject=Storkino%20early%20access%20request">Request early access</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span>Storkino, hello@storkino.com</span>
+      <nav aria-label="Legal"><a href="/en/privacy.html">Privacy</a><a href="/en/terms.html">Terms</a><a href="/en/support.html">Support</a></nav>
+    </div>
+    <p class="disclaimer">Storkino is not a medical device and does not replace your doctor. It does not diagnose or suggest doses. In an emergency, call your local emergency number.</p>
+  </div>
+</footer>
+</body>
+</html>

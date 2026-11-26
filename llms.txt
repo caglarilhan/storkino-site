@@ -1,6 +1,6 @@
 # Storkino
 
-> Storkino is a baby care app for tracking sleep, feeding, diapers, health and growth with family sharing, optional end-to-end encrypted sync, and no ads or trackers. Coming soon.
+> Storkino is a baby care app for tracking sleep, feeding, diapers, health and growth. Records are encrypted; family sync between phones comes in a later version. No ads or trackers. Coming soon.
 
 ## Pages
 - [Storkino (English)](https://storkino.com/)
@@ -11,5 +11,7 @@
 - [Privacy](https://storkino.com/en/privacy.html)
 - [Terms](https://storkino.com/en/terms.html)
 - [Support](https://storkino.com/en/support.html)
+- [Private baby tracker (English)](https://storkino.com/private-baby-tracker/)
+- [Baby-Tracker ohne Konto (Deutsch)](https://storkino.com/de/private-baby-tracker/)
 
 Contact: hello@storkino.com
