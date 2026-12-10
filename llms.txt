@@ -8,6 +8,7 @@
 - [Storkino (Deutsch)](https://storkino.com/de/)
 - [Storkino (Français)](https://storkino.com/fr/)
 - [Storkino (Español)](https://storkino.com/es/)
+- [Sources and method](https://storkino.com/sources/)
 - [Privacy](https://storkino.com/en/privacy.html)
 - [Terms](https://storkino.com/en/terms.html)
 - [Support](https://storkino.com/en/support.html)

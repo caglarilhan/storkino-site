@@ -111,14 +111,24 @@ section{padding:88px 0}
 .privacy-grid dt{font-weight:700;font-size:18px}
 .privacy-grid dd{margin:6px 0 0;color:var(--text2)}
 
-.sources{padding-top:0}
-.sources h2{font-size:26px;margin-bottom:10px}
-.sources p{color:var(--text2);max-width:60ch}
-.orgs{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.privacy-wrap{display:grid;grid-template-columns:1fr 300px;gap:64px;align-items:center}
+.privacy-art{width:100%;height:auto;display:block}
+
+/* Method: a real four-step sequence, so the numbers carry meaning; the rule echoes the stage rail. */
+.method{background:#f1f4ff;border-top:1px solid #dfe5fb}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;position:relative;counter-reset:step}
+.steps:before{content:'';position:absolute;left:0;right:0;top:17px;height:2px;background:#d3dbf7}
+.steps li{position:relative;padding-top:58px;counter-increment:step}
+.steps li:before{content:counter(step);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--paper);border:2px solid var(--blue);color:var(--blue);font-weight:700;font-size:15px;line-height:32px;text-align:center}
+.steps h3{font-size:21px;line-height:1.2;margin-bottom:8px}
+.steps p{color:var(--text2);font-size:16px;max-width:34ch}
+.orgs-intro{margin-top:48px;color:var(--text2);font-size:15px}
+.orgs{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:10px}
 .orgs li{border:1px solid var(--line);background:var(--paper);border-radius:var(--r-pill);padding:8px 16px;font-size:15px;font-weight:600}
 
 .faq{background:var(--paper);border-block:1px solid var(--line)}
 .faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:64px}
+.faq-aside .shot{width:min(240px,100%);margin-top:8px}
 details{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;list-style:none;padding:22px 40px 22px 0;font-weight:700;font-size:18px;position:relative}
 summary::-webkit-details-marker{display:none}
@@ -160,6 +170,13 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:15px;color
   .rail:before{right:auto;width:1320px}
   .rail li{flex:0 0 132px;scroll-snap-align:start}
   .privacy-grid{grid-template-columns:1fr}
+  .privacy-wrap{grid-template-columns:1fr;gap:40px}
+  .privacy-art{width:min(300px,84%);margin-inline:auto}
+  .steps{grid-template-columns:1fr;gap:28px}
+  .steps:before{left:17px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .steps li{padding:4px 0 0 60px}
+  .faq-aside{display:contents}
+  .faq-aside .shot{order:2;width:min(260px,70%);margin:0 auto}
   .ctas .btn{flex:1 1 auto}
 }
 .langs{display:flex;gap:2px}
@@ -226,8 +243,8 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:15px;color
         <p>Add a question to your doctor brief in one tap.</p>
       </div>
       <div class="cell sounds">
-        <h3>Reviewed by a clinical psychologist</h3>
-        <p>The guide was written for this app from published public-health sources and reviewed by a licensed clinical psychologist.</p>
+        <h3>Clinical psychologist review</h3>
+        <p>Guides are reviewed by a licensed clinical psychologist before release.</p>
       </div>
     </div>
   </div>
@@ -269,7 +286,8 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:15px;color
 </section>
 
 <section id="gizlilik">
-  <div class="wrap">
+  <div class="wrap privacy-wrap">
+   <div>
     <div class="head"><h2>Your records stay on your phone.</h2></div>
     <dl class="privacy-grid">
       <div><dt>No account</dt><dd>No login, email or password.</dd></div>
@@ -277,22 +295,37 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:15px;color
       <div><dt>No ads, no tracking</dt><dd>No analytics SDK, no ad network, no selling of data.</dd></div>
       <div><dt>Optional weather</dt><dd>If you turn it on, only the place name you type is sent to open-meteo.com.</dd></div>
     </dl>
+   </div>
+   <svg class="privacy-art" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340"><rect width="320" height="340" rx="32" fill="#eceafc"/><path d="M50 88h46a17 17 0 0 0 0-34 23 23 0 0 0-43-5 15 15 0 0 0-3 39z" fill="#fff" stroke="#aaa3d3" stroke-width="2.5" stroke-linejoin="round"/><path d="M232 68q26-25 52 0q-26 25-52 0z" fill="#fff" stroke="#aaa3d3" stroke-width="2.5" stroke-linejoin="round"/><circle cx="258" cy="68" r="7.5" fill="#aaa3d3"/><path d="M40 40l74 56M228 40l60 56" stroke="#f18b70" stroke-width="5" stroke-linecap="round"/><path d="M73 104c6 14 16 22 28 26M258 100c-4 16-14 26-28 32" fill="none" stroke="#aaa3d3" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 8"/><rect x="100" y="98" width="120" height="222" rx="24" fill="#fff" stroke="#172638" stroke-width="6"/><rect x="140" y="110" width="40" height="8" rx="4" fill="#172638"/><g><circle cx="125" cy="140" r="9" fill="#ffd9c4"/><rect x="142" y="133" width="56" height="6" rx="3" fill="#172638"/><rect x="142" y="143" width="36" height="5" rx="2.5" fill="#d6d1c6"/><circle cx="125" cy="178" r="9" fill="#d9d5fb"/><rect x="142" y="171" width="48" height="6" rx="3" fill="#172638"/><rect x="142" y="181" width="44" height="5" rx="2.5" fill="#d6d1c6"/><circle cx="125" cy="216" r="9" fill="#cfdcff"/><rect x="142" y="209" width="58" height="6" rx="3" fill="#172638"/><rect x="142" y="219" width="30" height="5" rx="2.5" fill="#d6d1c6"/><circle cx="125" cy="254" r="9" fill="#ffd9c4"/><rect x="142" y="247" width="40" height="6" rx="3" fill="#172638"/></g><circle cx="214" cy="282" r="32" fill="#4267df" stroke="#eceafc" stroke-width="6"/><path d="M203 280v-8a11 11 0 0 1 22 0v8" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/><rect x="198" y="278" width="32" height="24" rx="6" fill="#fff"/><circle cx="214" cy="289" r="3.5" fill="#4267df"/></svg>
   </div>
 </section>
 
-<section class="sources" aria-labelledby="kaynak-h">
+<section class="method" id="kaynaklar" aria-labelledby="kaynak-h">
   <div class="wrap">
-    <h2 id="kaynak-h">Where the guidance comes from</h2>
-    <p>Sources include:</p>
+    <div class="head">
+      <h2 id="kaynak-h">Where the guidance comes from</h2>
+      <p>The guides were written for this app from pages published by health and child-development institutions. Each guide goes through four steps:</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Written from the institution's page</h3><p>Our source log records which page backs each warning sign.</p></li>
+      <li><h3>Unsupported text is removed</h3><p>A sentence with no support on a source page is rewritten or removed.</p></li>
+      <li><h3>Checked in five languages</h3><p>An automated test checks that every guide is complete in five languages and names only approved sources.</p></li>
+      <li><h3>Reviewed by a psychologist</h3><p>Guides are reviewed by a licensed clinical psychologist before release.</p></li>
+    </ol>
+    <p class="orgs-intro">Sources include:</p>
     <ul class="orgs">
-      <li>WHO</li><li>UNICEF</li><li>AAP</li><li>CDC</li><li>NHS</li><li>NICE</li><li>NSPCC</li><li>Turkish Ministry of Health</li><li>DGKJ</li><li>AEP</li><li>American Academy of Sleep Medicine</li><li>Harvard Center on the Developing Child</li>
+      <li>WHO</li><li>UNICEF</li><li>AAP</li><li>CDC</li><li>NHS</li><li>NICE</li><li>NSPCC</li><li>American Academy of Sleep Medicine</li><li>Harvard Center on the Developing Child</li><li>Zero to Three</li>
     </ul>
+    <p class="more"><a href="/sources/">See all sources and the full method</a></p>
   </div>
 </section>
 
 <section class="faq" id="sss">
   <div class="wrap faq-grid">
-    <div class="head"><h2>Frequently asked questions</h2></div>
+    <div class="faq-aside">
+      <div class="head"><h2>Frequently asked questions</h2></div>
+      <div class="shot"><img src="/assets/shots/en/plan.webp" width="640" height="1391" loading="lazy" alt="Plan screen: a friendships and peer pressure focus with the next step and an “instead of / try” example"></div>
+    </div>
     <div>
       <details open><summary>Do I need an account?</summary><p>No. There is no account and no login. Your records stay on your iPhone and care records are encrypted on the device.</p></details>
       <details><summary>Is it free?</summary><p>The current stage, the first guide, one plan focus, helplines and the emergency card are free. Premium adds every stage and guide, plans with up to three focuses and PDF reports such as the doctor brief. It is available as a monthly or yearly subscription or a one-time lifetime purchase, billed by Apple.</p></details>
@@ -317,7 +350,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:15px;color
   <div class="wrap">
     <div class="foot">
       <span>Storkino, hello@storkino.com</span>
-      <nav aria-label="Legal"><a href="/en/privacy.html">Privacy</a><a href="/en/terms.html">Terms</a><a href="/en/support.html">Support</a></nav>
+      <nav aria-label="Legal"><a href="/en/privacy.html">Privacy</a><a href="/en/terms.html">Terms</a><a href="/en/support.html">Support</a><a href="/sources/">Sources and method</a></nav>
     </div>
     <p class="disclaimer">Storkino is not a medical device and does not replace your doctor. It does not diagnose or suggest doses. In an emergency, call your local emergency number.</p>
   </div>

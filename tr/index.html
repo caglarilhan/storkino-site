@@ -111,14 +111,24 @@ section{padding:88px 0}
 .privacy-grid dt{font-weight:700;font-size:18px}
 .privacy-grid dd{margin:6px 0 0;color:var(--text2)}
 
-.sources{padding-top:0}
-.sources h2{font-size:26px;margin-bottom:10px}
-.sources p{color:var(--text2);max-width:60ch}
-.orgs{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.privacy-wrap{display:grid;grid-template-columns:1fr 300px;gap:64px;align-items:center}
+.privacy-art{width:100%;height:auto;display:block}
+
+/* Method: a real four-step sequence, so the numbers carry meaning; the rule echoes the stage rail. */
+.method{background:#f1f4ff;border-top:1px solid #dfe5fb}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;position:relative;counter-reset:step}
+.steps:before{content:'';position:absolute;left:0;right:0;top:17px;height:2px;background:#d3dbf7}
+.steps li{position:relative;padding-top:58px;counter-increment:step}
+.steps li:before{content:counter(step);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--paper);border:2px solid var(--blue);color:var(--blue);font-weight:700;font-size:15px;line-height:32px;text-align:center}
+.steps h3{font-size:21px;line-height:1.2;margin-bottom:8px}
+.steps p{color:var(--text2);font-size:16px;max-width:34ch}
+.orgs-intro{margin-top:48px;color:var(--text2);font-size:15px}
+.orgs{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:10px}
 .orgs li{border:1px solid var(--line);background:var(--paper);border-radius:var(--r-pill);padding:8px 16px;font-size:15px;font-weight:600}
 
 .faq{background:var(--paper);border-block:1px solid var(--line)}
 .faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:64px}
+.faq-aside .shot{width:min(240px,100%);margin-top:8px}
 details{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;list-style:none;padding:22px 40px 22px 0;font-weight:700;font-size:18px;position:relative}
 summary::-webkit-details-marker{display:none}
@@ -160,6 +170,13 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:15px;color
   .rail:before{right:auto;width:1320px}
   .rail li{flex:0 0 132px;scroll-snap-align:start}
   .privacy-grid{grid-template-columns:1fr}
+  .privacy-wrap{grid-template-columns:1fr;gap:40px}
+  .privacy-art{width:min(300px,84%);margin-inline:auto}
+  .steps{grid-template-columns:1fr;gap:28px}
+  .steps:before{left:17px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .steps li{padding:4px 0 0 60px}
+  .faq-aside{display:contents}
+  .faq-aside .shot{order:2;width:min(260px,70%);margin:0 auto}
   .ctas .btn{flex:1 1 auto}
 }
 .langs{display:flex;gap:2px}
@@ -226,8 +243,8 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:15px;color
         <p>Bir soruyu tek dokunuşla doktor özetine ekleyin.</p>
       </div>
       <div class="cell sounds">
-        <h3>Klinik psikolog onaylı</h3>
-        <p>Rehber, yayımlanmış halk sağlığı kaynaklarından bu uygulama için yazıldı ve lisanslı bir klinik psikolog tarafından gözden geçirildi.</p>
+        <h3>Klinik psikolog incelemesi</h3>
+        <p>Rehberler yayımlanmadan önce lisanslı bir klinik psikolog tarafından gözden geçirilir.</p>
       </div>
     </div>
   </div>
@@ -269,7 +286,8 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:15px;color
 </section>
 
 <section id="gizlilik">
-  <div class="wrap">
+  <div class="wrap privacy-wrap">
+   <div>
     <div class="head"><h2>Kayıtlarınız telefonunuzda.</h2></div>
     <dl class="privacy-grid">
       <div><dt>Hesap yok</dt><dd>Giriş, e-posta ya da şifre istemez.</dd></div>
@@ -277,22 +295,37 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:15px;color
       <div><dt>Reklam ve izleyici yok</dt><dd>Analiz paketi, reklam ağı ya da veri satışı yok.</dd></div>
       <div><dt>İsteğe bağlı hava durumu</dt><dd>Açarsanız yalnızca yazdığınız yer adı open-meteo.com'a gönderilir.</dd></div>
     </dl>
+   </div>
+   <svg class="privacy-art" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340"><rect width="320" height="340" rx="32" fill="#eceafc"/><path d="M50 88h46a17 17 0 0 0 0-34 23 23 0 0 0-43-5 15 15 0 0 0-3 39z" fill="#fff" stroke="#aaa3d3" stroke-width="2.5" stroke-linejoin="round"/><path d="M232 68q26-25 52 0q-26 25-52 0z" fill="#fff" stroke="#aaa3d3" stroke-width="2.5" stroke-linejoin="round"/><circle cx="258" cy="68" r="7.5" fill="#aaa3d3"/><path d="M40 40l74 56M228 40l60 56" stroke="#f18b70" stroke-width="5" stroke-linecap="round"/><path d="M73 104c6 14 16 22 28 26M258 100c-4 16-14 26-28 32" fill="none" stroke="#aaa3d3" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 8"/><rect x="100" y="98" width="120" height="222" rx="24" fill="#fff" stroke="#172638" stroke-width="6"/><rect x="140" y="110" width="40" height="8" rx="4" fill="#172638"/><g><circle cx="125" cy="140" r="9" fill="#ffd9c4"/><rect x="142" y="133" width="56" height="6" rx="3" fill="#172638"/><rect x="142" y="143" width="36" height="5" rx="2.5" fill="#d6d1c6"/><circle cx="125" cy="178" r="9" fill="#d9d5fb"/><rect x="142" y="171" width="48" height="6" rx="3" fill="#172638"/><rect x="142" y="181" width="44" height="5" rx="2.5" fill="#d6d1c6"/><circle cx="125" cy="216" r="9" fill="#cfdcff"/><rect x="142" y="209" width="58" height="6" rx="3" fill="#172638"/><rect x="142" y="219" width="30" height="5" rx="2.5" fill="#d6d1c6"/><circle cx="125" cy="254" r="9" fill="#ffd9c4"/><rect x="142" y="247" width="40" height="6" rx="3" fill="#172638"/></g><circle cx="214" cy="282" r="32" fill="#4267df" stroke="#eceafc" stroke-width="6"/><path d="M203 280v-8a11 11 0 0 1 22 0v8" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/><rect x="198" y="278" width="32" height="24" rx="6" fill="#fff"/><circle cx="214" cy="289" r="3.5" fill="#4267df"/></svg>
   </div>
 </section>
 
-<section class="sources" aria-labelledby="kaynak-h">
+<section class="method" id="kaynaklar" aria-labelledby="kaynak-h">
   <div class="wrap">
-    <h2 id="kaynak-h">Rehberlerin dayandığı kaynaklar</h2>
-    <p>Kaynaklar arasında şunlar bulunur:</p>
+    <div class="head">
+      <h2 id="kaynak-h">Rehberlerin dayandığı kaynaklar</h2>
+      <p>Rehberler, sağlık ve çocuk gelişimi kurumlarının yayımladığı sayfalardan bu uygulama için yazıldı. Her rehber şu dört adımdan geçer:</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Kurumun sayfasından yazılır</h3><p>Kaynak kaydımız, her uyarı işaretinin hangi sayfaya dayandığını tutar.</p></li>
+      <li><h3>Kaynağı olmayan çıkarılır</h3><p>Kaynak sayfada karşılığı olmayan cümle yeniden yazılır ya da çıkarılır.</p></li>
+      <li><h3>Beş dilde kontrol edilir</h3><p>Otomatik bir test, her rehberin beş dilde eksiksiz olduğunu ve yalnızca onaylı kaynakları gösterdiğini denetler.</p></li>
+      <li><h3>Psikolog inceler</h3><p>Rehberler yayımlanmadan önce lisanslı bir klinik psikolog tarafından gözden geçirilir.</p></li>
+    </ol>
+    <p class="orgs-intro">Kaynaklar arasında şunlar bulunur:</p>
     <ul class="orgs">
-      <li>WHO</li><li>UNICEF</li><li>AAP</li><li>CDC</li><li>NHS</li><li>NICE</li><li>NSPCC</li><li>T.C. Sağlık Bakanlığı</li><li>DGKJ</li><li>AEP</li><li>American Academy of Sleep Medicine</li><li>Harvard Center on the Developing Child</li>
+      <li>WHO</li><li>UNICEF</li><li>AAP</li><li>CDC</li><li>NHS</li><li>NICE</li><li>NSPCC</li><li>American Academy of Sleep Medicine</li><li>Harvard Center on the Developing Child</li><li>Zero to Three</li>
     </ul>
+    <p class="more"><a href="/tr/sources/">Tüm kaynakları ve yöntemi görün</a></p>
   </div>
 </section>
 
 <section class="faq" id="sss">
   <div class="wrap faq-grid">
-    <div class="head"><h2>Sık sorulanlar</h2></div>
+    <div class="faq-aside">
+      <div class="head"><h2>Sık sorulanlar</h2></div>
+      <div class="shot"><img src="/assets/shots/tr/plan.webp" width="640" height="1391" loading="lazy" alt="Plan ekranı: arkadaşlık ve akran baskısı odağı, sıradaki adım ve “bunun yerine / şunu deneyin” örneği"></div>
+    </div>
     <div>
       <details open><summary>Hesap açmam gerekiyor mu?</summary><p>Hayır. Hesap ve giriş yok. Kayıtlarınız iPhone'unuzda kalır, bakım kayıtları cihazda şifrelenir.</p></details>
       <details><summary>Ücretsiz mi?</summary><p>Çocuğunuzun içinde bulunduğu evre, ilk rehber, bir plan odağı, yardım hatları ve acil durum kartı ücretsiz. Premium; tüm evreleri ve rehberleri, üç odaklı planı ve doktor özeti gibi PDF raporlarını açar. Aylık ya da yıllık abonelik veya tek seferlik ömür boyu satın alma olarak sunulur; ödeme Apple üzerinden yapılır.</p></details>
@@ -317,7 +350,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:15px;color
   <div class="wrap">
     <div class="foot">
       <span>Storkino, hello@storkino.com</span>
-      <nav aria-label="Yasal"><a href="/tr/privacy.html">Gizlilik</a><a href="/tr/terms.html">Koşullar</a><a href="/tr/support.html">Destek</a></nav>
+      <nav aria-label="Yasal"><a href="/tr/privacy.html">Gizlilik</a><a href="/tr/terms.html">Koşullar</a><a href="/tr/support.html">Destek</a><a href="/tr/sources/">Kaynaklar ve yöntem</a></nav>
     </div>
     <p class="disclaimer">Storkino bir tıbbi cihaz değildir ve doktorun yerine geçmez. Teşhis koymaz, doz önermez. Acil durumda yerel acil numaranızı arayın.</p>
   </div>
