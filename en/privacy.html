@@ -255,16 +255,40 @@ header{border:0}
 .foot nav a{text-decoration:none;font-weight:600;color:var(--ink)}.foot nav a:hover{text-decoration:underline;text-underline-offset:4px}
 .copy{margin-top:28px;font-size:13.5px}
 /* motion */
+[id]{scroll-margin-top:84px}
+.sc:focus-visible,.gc:focus-visible,.pg:focus-visible,.btn:focus-visible{outline-offset:4px}
+.sc:focus-visible{transform:translateY(-4px)}.gc:focus-visible,.pg:focus-visible{transform:translateY(-3px)}
+.rail a:focus-visible{border-radius:14px}
+@media (hover:none){.sc:hover,.gc:hover,.pg:hover,.btn:hover,.rail a:hover,.sc:hover img,.gc:hover .go:after{transform:none}}
 @media (prefers-reduced-motion:no-preference){
   html{scroll-behavior:smooth}
   @keyframes rise{from{opacity:0;transform:translateY(16px)}}
-  @keyframes lift{from{transform:translateY(22px)}}
   @keyframes bob{to{transform:translateY(-8px)}}
   .rise{animation:rise .9s var(--ease) both}.d1{animation-delay:.08s}.d2{animation-delay:.16s}.d3{animation-delay:.26s}
   .stat{animation:rise .9s var(--ease) .4s both,bob 5s ease-in-out 1.4s infinite alternate}
-  /* scroll reveal moves but never hides: content stays visible where scroll timelines do not run */
+  /* scroll-driven: only where timelines run, so unsupported browsers show everything static */
   @supports (animation-timeline:view()){
-    .rv{animation:lift linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+    @keyframes rv{from{opacity:0;transform:translateY(28px) scale(.985)}}
+    @keyframes px{to{transform:translateY(-36px)}}
+    @keyframes pxi{from{transform:scale(1.08)}to{transform:scale(1.08) translateY(5%)}}
+    @keyframes prog{from{transform:scaleX(0)}}
+    :is(.blk-h,.bandbar,.stages>li,.gg h3,.gcards>li,.trust,.art section>h2,.glance li,.know li,.focus4>div,.howto li,.pair,.why,.flags,.pnote,.srcbox,.note,.minis>li,.rail,.pager){
+      animation:rv linear both;animation-timing-function:cubic-bezier(.23,1,.32,1);animation-timeline:view(block);animation-range:entry 0% entry 220px}
+    /* column stagger: later siblings in a row start a little later */
+    :is(.stages,.gcards,.glance,.know,.focus4,.pairs,.minis)>:nth-child(4n+2){animation-range:entry 30px entry 250px}
+    :is(.stages,.gcards,.glance,.know,.focus4,.pairs,.minis)>:nth-child(4n+3){animation-range:entry 60px entry 280px}
+    :is(.stages,.gcards,.glance,.know,.focus4,.pairs,.minis)>:nth-child(4n+4){animation-range:entry 90px entry 310px}
+    .fig img{animation:px linear both;animation-timeline:scroll(root);animation-range:0 700px}
+    .sh .im img{animation:pxi linear both;animation-timeline:scroll(root);animation-range:0 640px}
+    body:has(.art) .top:after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:3px;transform-origin:0 50%;
+      background:linear-gradient(90deg,#efb1ac,#f3be8f,#ead27a,#c8b6ec,#a8bbf1);animation:prog linear both;animation-timeline:scroll(root)}
+  }
+}
+@media (prefers-reduced-motion:no-preference) and (max-width:600px){
+  @supports (animation-timeline:view()){
+    /* horizontal rails: items share the rail's vertical position, so reveal the rail itself */
+    .hs>li{animation:none}
+    .hs{animation:rv linear both;animation-timing-function:cubic-bezier(.23,1,.32,1);animation-timeline:view(block);animation-range:entry 0% entry 200px}
   }
 }
 @media (max-width:900px){
