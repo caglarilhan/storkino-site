@@ -1,6 +1,6 @@
 # Storkino
 
-> Storkino is a parenting guide from birth to 13: stage-by-stage guides, what to say instead, a plan for what you face now and an offline emergency card. No account, no ads or trackers. Coming soon to the App Store.
+> Storkino is a free, sourced parenting guide from birth to 13: a page for each of 13 age stages and 19 guides for everyday questions, in English, Turkish, German, French and Spanish. Information only, not medical advice. No account, no ads, no tracking.
 
 ## Pages
 - [Storkino (English)](https://storkino.com/)
@@ -10,7 +10,5 @@
 - [Storkino (Español)](https://storkino.com/es/)
 - [Sources and method](https://storkino.com/sources/)
 - [Privacy](https://storkino.com/en/privacy.html)
-- [Terms](https://storkino.com/en/terms.html)
-- [Support](https://storkino.com/en/support.html)
 
 Contact: hello@storkino.com

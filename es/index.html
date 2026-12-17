@@ -2,358 +2,169 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7rxrwDyWrayPJ6G+mEs2irIKnAwmcAzgF61iQWIIJiU='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#fbf9f4">
-<link rel="alternate" hreflang="en" href="https://storkino.com/"><link rel="alternate" hreflang="tr" href="https://storkino.com/tr/"><link rel="alternate" hreflang="de" href="https://storkino.com/de/"><link rel="alternate" hreflang="fr" href="https://storkino.com/fr/"><link rel="alternate" hreflang="es" href="https://storkino.com/es/"><link rel="alternate" hreflang="x-default" href="https://storkino.com/"><meta property="og:locale" content="es_ES"><meta property="og:url" content="https://storkino.com/es/"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://storkino.com/#org", "name": "Storkino", "url": "https://storkino.com/", "logo": "https://storkino.com/assets/logo-192.png"}, {"@type": "WebSite", "@id": "https://storkino.com/#website", "name": "Storkino", "url": "https://storkino.com/", "inLanguage": "es", "publisher": {"@id": "https://storkino.com/#org"}}, {"@type": "MobileApplication", "name": "Storkino", "description": "Guía de crianza de 0 a 13 años: guías por etapa, qué decir en su lugar, un plan para ahora y tarjeta de emergencia sin conexión. Sin cuenta.", "operatingSystem": "iOS", "applicationCategory": "HealthApplication", "url": "https://storkino.com/es/", "inLanguage": "es", "publisher": {"@id": "https://storkino.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Necesito una cuenta?", "acceptedAnswer": {"@type": "Answer", "text": "No. No hay cuenta ni inicio de sesión. Tus registros se quedan en tu iPhone y los datos de cuidado se cifran en el dispositivo."}}, {"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "La etapa actual, la primera guía, un tema del plan, las líneas de ayuda y la tarjeta de emergencia son gratis. Premium añade todas las etapas y guías, planes con hasta tres temas e informes en PDF como el resumen para el médico. Suscripción mensual o anual, o compra única de por vida, cobrada por Apple."}}, {"@type": "Question", "name": "¿Para qué edades es?", "acceptedAnswer": {"@type": "Answer", "text": "Del nacimiento a los 13 años: 13 etapas y 19 guías paso a paso."}}, {"@type": "Question", "name": "¿Habrá versión para Android?", "acceptedAnswer": {"@type": "Answer", "text": "Storkino se desarrolla primero para iPhone. Todavía no hay fecha para Android."}}, {"@type": "Question", "name": "¿Hay un diario del bebé?", "acceptedAnswer": {"@type": "Answer", "text": "Para niños menores de 2 años hay un diario del bebé opcional con tomas, sueño y pañales. Está desactivado hasta que lo actives en Ajustes."}}, {"@type": "Question", "name": "¿Storkino diagnostica?", "acceptedAnswer": {"@type": "Answer", "text": "No. Storkino es una herramienta de registro y orientación. No diagnostica, no puntúa ni hace pruebas, y no sustituye a tu médico. En una emergencia, llama a tu número de emergencias local."}}]}]}</script>
-<title>Storkino: guía de crianza de 0 a 13 años</title>
-<meta name="description" content="Guía de crianza de 0 a 13 años: guías por etapa, qué decir en su lugar, un plan para ahora y tarjeta de emergencia sin conexión. Sin cuenta.">
+<title>Storkino: guía de crianza del nacimiento a los 13 años</title>
+<meta name="description" content="Guías de crianza gratuitas y con fuentes, del nacimiento a los 13 años: qué es habitual en cada etapa, 19 guías del día a día y cuándo consultar.">
 <link rel="canonical" href="https://storkino.com/es/">
-<meta property="og:type" content="website"><meta property="og:title" content="Storkino: Guía de crianza 0-13">
-<meta property="og:description" content="Guías etapa a etapa, qué decir en su lugar y un plan para lo que vives ahora. Sin cuenta, sin anuncios; tus registros se quedan en tu iPhone.">
-<meta property="og:image" content="https://storkino.com/assets/hero.webp"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://storkino.com/"><link rel="alternate" hreflang="tr" href="https://storkino.com/tr/"><link rel="alternate" hreflang="de" href="https://storkino.com/de/"><link rel="alternate" hreflang="fr" href="https://storkino.com/fr/"><link rel="alternate" hreflang="es" href="https://storkino.com/es/"><link rel="alternate" hreflang="x-default" href="https://storkino.com/">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-<link rel="preload" as="image" href="/assets/hero.webp" imagesrcset="/assets/hero-800.webp 800w, /assets/hero.webp 1500w" imagesizes="(max-width:900px) calc(100vw - 32px), 460px" fetchpriority="high">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Storkino"><meta property="og:title" content="Storkino: guía de crianza del nacimiento a los 13 años"><meta property="og:description" content="Guías de crianza gratuitas y con fuentes, del nacimiento a los 13 años: qué es habitual en cada etapa, 19 guías del día a día y cuándo consultar."><meta property="og:url" content="https://storkino.com/es/"><meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://storkino.com/assets/hero.webp"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://storkino.com/#website", "url": "https://storkino.com/", "name": "Storkino", "inLanguage": ["en", "tr", "de", "fr", "es"]}, {"@type": "WebPage", "@id": "https://storkino.com/es/", "url": "https://storkino.com/es/", "name": "Storkino: guía de crianza del nacimiento a los 13 años", "description": "Guías de crianza gratuitas y con fuentes, del nacimiento a los 13 años: qué es habitual en cada etapa, 19 guías del día a día y cuándo consultar.", "inLanguage": "es", "isPartOf": {"@id": "https://storkino.com/#website"}}]}</script>
 <style>
 @font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/DMSans-latin-f71cbe2c.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
 @font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/DMSans-latin-ext-7477c839.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF}
 @font-face{font-family:Fraunces;font-style:normal;font-weight:500 700;font-display:swap;src:url(/assets/fonts/Fraunces-latin-9bf2a442.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
 @font-face{font-family:Fraunces;font-style:normal;font-weight:500 700;font-display:swap;src:url(/assets/fonts/Fraunces-latin-ext-fa7580ac.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF}
-
-/* Brand tokens from site/landing/index.html; secondary text uses the 1.1 AA value (docs/design/tokens-1.1.md). */
-:root{
-  --ink:#172638;--text2:#545c64;--cream:#fbf9f4;--paper:#fff;--blue:#4267df;--blue-wash:#e6ebff;
-  --coral:#f18b70;--peach:#fde9de;--sleep:#eceafc;--feed:#ffefe2;--line:#e9e6df;
-  --r-card:24px;--r-pill:999px;--shadow:0 22px 60px rgba(23,38,56,.10);
-}
+:root{--ink:#172638;--text2:#545c64;--cream:#fbf9f4;--paper:#fff;--blue:#4267df;--blue-wash:#e6ebff;--coral:#f18b70;--peach:#fde9de;--line:#e9e6df}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.03em;margin:0;text-wrap:balance}
 p{margin:0}
-.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
-.skip{position:absolute;left:16px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px}.skip:focus{top:8px}
-
-header{position:sticky;top:0;z-index:10;background:rgba(251,249,244,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:23px;letter-spacing:-.04em;text-decoration:none}
-.logo svg{width:38px;height:38px}
-.links{display:flex;gap:28px;font-size:15px;font-weight:600;color:var(--text2)}
-.links a{text-decoration:none}.links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:var(--r-pill);font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;transition:transform .2s cubic-bezier(.2,.8,.2,1),background-color .2s}
-.btn:active{transform:scale(.98)}
-.btn-primary{background:var(--blue);color:#fff}.btn-primary:hover{background:#3a5bd0}
-.btn-ghost{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line);background:var(--paper)}.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px #cfcabe}
-.nav .btn{min-height:42px;padding:0 18px;font-size:14px}
-
-.hero{padding:40px 0 72px}
-.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
-.status{display:inline-block;font-size:14px;font-weight:600;color:#3451b8;background:var(--blue-wash);padding:6px 14px;border-radius:var(--r-pill);margin-bottom:22px}
-.hero h1{font-size:clamp(40px,4.4vw,64px);line-height:1.04}
-.hero .lede{font-size:19px;color:var(--text2);max-width:30ch;margin:22px 0 32px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px}
-.stage{position:relative;padding-left:22%}
-.stage .art{border-radius:32px;aspect-ratio:1/1.1;object-fit:cover;object-position:62% 50%;width:100%}
-.phone{position:absolute;left:0;bottom:-32px;width:min(42%,224px);border-radius:34px;border:7px solid var(--ink);background:var(--ink);box-shadow:var(--shadow);overflow:hidden}
-.phone img,.shot img{border-radius:27px}
-
-section{padding:88px 0}
-.head{max-width:640px;margin-bottom:44px}
-.head h2{font-size:clamp(32px,3.8vw,48px);line-height:1.08}
-.head p{color:var(--text2);margin-top:16px;max-width:58ch}
-
-/* Daily bento: 4 items, 4 cells */
-.bento{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px}
-.cell{border-radius:var(--r-card);padding:30px;background:var(--paper);border:1px solid var(--line)}
-.cell h3{font-size:24px;line-height:1.15;margin-bottom:10px}
-.cell p{color:var(--text2);font-size:16px}
-.cell.log{grid-row:span 2;background:var(--feed);border-color:transparent;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
-.log .big{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(30px,3vw,40px);line-height:1.08;letter-spacing:-.03em;color:var(--ink)}
-.log ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-weight:600}
-.log li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid rgba(23,38,56,.1);padding-top:10px}
-.log li span{color:var(--text2);font-weight:400;text-align:right}
-.cell.sounds{grid-column:span 2;background:var(--sleep);border-color:transparent}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 14px;padding:0;list-style:none}
-.chips li{background:rgba(255,255,255,.8);padding:7px 14px;border-radius:var(--r-pill);font-size:15px;font-weight:600}
-.cell .note{font-size:14px;margin-top:6px}
-
-.growth{background:var(--paper);border-block:1px solid var(--line)}
-.growth-grid{display:grid;grid-template-columns:1fr 300px;gap:64px;align-items:start}
-.facts{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px;max-width:60ch}
-.facts li{padding-left:22px;position:relative;color:var(--text2)}
-.facts li b{color:var(--ink);font-weight:600}
-.facts li:before{content:'';position:absolute;left:0;top:.75em;width:10px;height:2px;background:var(--coral)}
-.shot{border-radius:34px;border:7px solid var(--ink);background:var(--ink);box-shadow:var(--shadow);overflow:hidden}
-/* The signature element: the app's real 10 stages as one rail, birth to school start. */
-.rail{margin:56px 0 0;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));list-style:none;padding:0;position:relative}
-.rail:before{content:'';position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
-.rail li{position:relative;padding:30px 10px 0 0;font-size:14px;line-height:1.35}
-.rail li:before{content:'';position:absolute;left:0;top:2px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:2px solid #c9c4b8}
-.rail .age{display:block;font-weight:700;color:var(--ink);margin-bottom:4px}
-.rail .name{color:var(--text2)}
-.rail .now:before{background:var(--coral);border-color:var(--coral);box-shadow:0 0 0 6px rgba(241,139,112,.22)}
-.rail .now .age{color:#b23f29}
-.free{margin-top:30px;font-size:15px;color:var(--text2)}
-
-.care{background:var(--peach)}
-.care-grid{display:grid;grid-template-columns:300px 1fr;gap:72px;align-items:center}
-.care dl{margin:0;display:grid;gap:26px}
-.care dt{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:22px;letter-spacing:-.02em}
-.care dd{margin:6px 0 0;color:var(--text2);max-width:52ch}
-.care .head{margin-bottom:34px}
-
-.privacy-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin:0}
-.privacy-grid div{border-top:1px solid var(--line);padding:22px 0 28px}
-.privacy-grid dt{font-weight:700;font-size:18px}
-.privacy-grid dd{margin:6px 0 0;color:var(--text2)}
-
-.privacy-wrap{display:grid;grid-template-columns:1fr 300px;gap:64px;align-items:center}
-.privacy-art{width:100%;height:auto;display:block}
-
-/* Method: a real four-step sequence, so the numbers carry meaning; the rule echoes the stage rail. */
-.method{background:#f1f4ff;border-top:1px solid #dfe5fb}
-.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;position:relative;counter-reset:step}
-.steps:before{content:'';position:absolute;left:0;right:0;top:17px;height:2px;background:#d3dbf7}
-.steps li{position:relative;padding-top:58px;counter-increment:step}
-.steps li:before{content:counter(step);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--paper);border:2px solid var(--blue);color:var(--blue);font-weight:700;font-size:15px;line-height:32px;text-align:center}
-.steps h3{font-size:21px;line-height:1.2;margin-bottom:8px}
-.steps p{color:var(--text2);font-size:16px;max-width:34ch}
-.orgs-intro{margin-top:48px;color:var(--text2);font-size:15px}
-.orgs{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:10px}
-.orgs li{border:1px solid var(--line);background:var(--paper);border-radius:var(--r-pill);padding:8px 16px;font-size:15px;font-weight:600}
-
-.faq{background:var(--paper);border-block:1px solid var(--line)}
-.faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:64px}
-.faq-aside .shot{width:min(240px,100%);margin-top:8px}
-details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;padding:22px 40px 22px 0;font-weight:700;font-size:18px;position:relative}
-summary::-webkit-details-marker{display:none}
-summary:after{content:'+';position:absolute;right:4px;top:16px;font-size:26px;font-weight:400;color:var(--blue);transition:transform .25s cubic-bezier(.2,.8,.2,1)}
-details[open] summary:after{transform:rotate(45deg)}
-details p{padding:0 0 24px;color:var(--text2);max-width:62ch}
-
-.closing{text-align:center;padding:96px 0 64px}
-.closing img{width:min(360px,80%);margin:0 auto 28px;border-radius:28px}
-.closing h2{font-size:clamp(32px,4vw,52px);line-height:1.08;margin-bottom:28px}
-footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:15px;color:var(--text2)}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
-.foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}
-.more{margin:24px 0 0}.more a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.disclaimer{margin-top:22px;font-size:14px;max-width:80ch}
-
-/* One orchestrated load moment in the hero; nothing else moves on its own. */
-@media (prefers-reduced-motion:no-preference){
-  .hero .reveal{opacity:0;transform:translateY(14px);animation:rise .8s cubic-bezier(.16,1,.3,1) forwards;animation-delay:calc(var(--i)*90ms)}
-  .phone{animation:lift 1s .35s cubic-bezier(.16,1,.3,1) both}
-  @keyframes rise{to{opacity:1;transform:none}}
-  @keyframes lift{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-}
-
-@media (max-width:900px){
-  .links{display:none}
-  .hero{padding:20px 0 72px}
-  .hero-grid,.growth-grid,.care-grid,.faq-grid{grid-template-columns:1fr;gap:40px}
-  .hero .lede{max-width:none}
-  .stage{padding-left:0}
-  .stage .art{aspect-ratio:4/3.4}
-  .phone{width:44%;left:auto;right:6%;bottom:-48px}
-  section{padding:64px 0}
-  .bento{grid-template-columns:1fr}
-  .cell.log{grid-row:auto}.cell.sounds{grid-column:auto}
-  .growth-grid .shot,.care-grid .shot{width:min(280px,80%);margin-inline:auto}
-  .care-grid .shot{order:2}
-  .rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-  .rail:before{right:auto;width:1320px}
-  .rail li{flex:0 0 132px;scroll-snap-align:start}
-  .privacy-grid{grid-template-columns:1fr}
-  .privacy-wrap{grid-template-columns:1fr;gap:40px}
-  .privacy-art{width:min(300px,84%);margin-inline:auto}
-  .steps{grid-template-columns:1fr;gap:28px}
-  .steps:before{left:17px;right:auto;top:0;bottom:0;width:2px;height:auto}
-  .steps li{padding:4px 0 0 60px}
-  .faq-aside{display:contents}
-  .faq-aside .shot{order:2;width:min(260px,70%);margin:0 auto}
-  .ctas .btn{flex:1 1 auto}
-}
+.wrap{width:min(1080px,100% - 32px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+header{border-bottom:1px solid var(--line)}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;letter-spacing:-.04em;text-decoration:none}
+.logo svg{width:34px;height:34px}
 .langs{display:flex;gap:2px}
 .langs a{display:inline-flex;align-items:center;min-height:32px;padding:0 7px;border-radius:8px;font-size:13px;font-weight:700;color:var(--text2);text-decoration:none}
-.langs a:hover{color:var(--ink)}
 .langs a[aria-current]{color:var(--ink);background:var(--blue-wash)}
-.nav-end{display:flex;align-items:center;gap:14px}
-@media (max-width:1080px){.links{display:none}}
-@media (max-width:640px){.nav .btn{display:none}.nav{gap:12px}}
+.intro{padding:64px 0 40px;max-width:760px}
+h1{font-size:clamp(36px,4.6vw,58px);line-height:1.05}
+.intro p{font-size:19px;color:var(--text2);margin-top:20px;max-width:60ch}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,2.8vw,34px);line-height:1.12;margin-bottom:22px}
+.prose p{max-width:66ch;color:var(--text2)}
+.prose p+p{margin-top:14px}
+.orgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin:0}
+.orgs div{display:flex;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.orgs dt{font-weight:700;min-width:7.5em}
+.orgs dd{margin:0;color:var(--text2)}
+.steps{list-style:none;margin:0;padding:0;counter-reset:step;position:relative;max-width:760px}
+.steps:before{content:'';position:absolute;left:17px;top:8px;bottom:8px;width:2px;background:#d3dbf7}
+.steps li{position:relative;padding:4px 0 26px 60px;counter-increment:step}
+.steps li:before{content:counter(step);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--paper);border:2px solid var(--blue);color:var(--blue);font-weight:700;font-size:15px;line-height:32px;text-align:center}
+.steps h3{font-size:21px;line-height:1.25;margin-bottom:6px}
+.steps p{color:var(--text2);max-width:62ch}
+.never{list-style:none;margin:0;padding:0;display:grid;gap:12px;max-width:66ch}
+.never li{padding-left:22px;position:relative;color:var(--text2)}
+.never li:before{content:'';position:absolute;left:0;top:.75em;width:10px;height:2px;background:var(--coral)}
+.aid{background:var(--peach);border-radius:24px;padding:30px 32px}
+.table-note{color:var(--text2);font-size:15px;margin:-8px 0 18px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:16px 0;border-top:1px solid var(--line)}
+thead th{font-size:13px;color:var(--text2);font-weight:700;padding:0 0 10px;border-top:0}
+tbody th{font-weight:700;width:30%;padding-right:28px;font-size:16px}
+td ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+td b{font-weight:700;margin-right:6px}
+td a{color:#3451b8;text-underline-offset:3px;overflow-wrap:anywhere}
+.caveat{background:var(--blue-wash);border-radius:24px;padding:28px 32px;margin:44px 0 64px}
+.caveat h2{font-size:24px;margin-bottom:10px}
+.caveat p{max-width:66ch}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:15px;color:var(--text2)}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+@media (max-width:760px){
+  .intro{padding:40px 0 28px}
+  .orgs{grid-template-columns:1fr}
+  .aid,.caveat{padding:24px 20px;border-radius:20px}
+  thead{display:none}
+  table,tbody,tr,th,td{display:block;width:100%}
+  tbody tr{border-top:1px solid var(--line);padding:16px 0}
+  tbody th,tbody td{border:0;padding:0}
+  tbody th{margin-bottom:8px;width:auto}
+}
+
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;z-index:9}
+.skip:focus{left:8px}
+.crumbs{padding:22px 0 0;font-size:15px;color:var(--text2)}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 10px}
+.crumbs li+li:before{content:'/';margin-right:10px;color:#9aa1a8}
+.crumbs a{text-underline-offset:3px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:56px 0 40px}
+.hero p{font-size:19px;color:var(--text2);margin-top:20px;max-width:52ch}
+.hero img{width:100%;height:auto;border-radius:28px;display:block;aspect-ratio:3/2;object-fit:cover}
+.chip{display:inline-block;font-size:14px;font-weight:700;color:#3451b8;background:var(--blue-wash);border-radius:8px;padding:2px 10px;line-height:1.7}
+.ruler{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.ruler a{display:block;height:100%;padding:16px 18px;background:var(--paper);border:1px solid var(--line);border-radius:18px;text-decoration:none;border-top:4px solid var(--blue)}
+.ruler a:hover{border-color:var(--blue)}
+.ruler .age{display:block;font-weight:700;color:#3451b8;font-size:15px}
+.ruler .t{display:block;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:18px;line-height:1.25;margin-top:6px;letter-spacing:-.02em}
+.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.cards a{display:block;height:100%;padding:20px 22px;background:var(--paper);border:1px solid var(--line);border-radius:20px;text-decoration:none}
+.cards a:hover{border-color:var(--blue)}
+.cards .t{display:block;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:20px;line-height:1.2;letter-spacing:-.02em;margin:10px 0 8px}
+.cards .s{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:var(--text2);font-size:15.5px;line-height:1.55}
+.note{background:var(--blue-wash);border-radius:24px;padding:28px 32px}
+.note h2{font-size:24px;margin-bottom:10px}
+.note p{max-width:68ch}
+.note p+p{margin-top:12px}
+.article{max-width:760px}
+.article .lead{font-size:20px;color:var(--text2);margin-top:18px}
+.article h1{margin-top:14px}.article header{margin-top:16px}
+.article section{padding:34px 0}
+.article h2{font-size:clamp(24px,2.6vw,30px);margin-bottom:16px}
+.tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tiles li{background:var(--blue-wash);border-radius:18px;padding:16px 18px;line-height:1.45}
+.ticks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.ticks li{position:relative;padding-left:26px}
+.ticks li:before{content:'';position:absolute;left:2px;top:.62em;width:12px;height:12px;border-radius:50%;border:3px solid var(--blue)}
+.focus{margin:0;display:grid;gap:14px}
+.focus div{display:grid;grid-template-columns:8.5em 1fr;gap:6px 18px;padding-top:14px;border-top:1px solid var(--line)}
+.focus dt{font-weight:700}
+.focus dd{margin:0;color:var(--text2)}
+.flags{background:var(--peach);border-radius:24px;padding:28px 30px;margin:6px 0}
+.flags h2{margin-bottom:10px}
+.flags .ticks li:before{border-color:var(--coral)}
+.parent{border-left:4px solid var(--coral);padding:6px 0 6px 22px;color:var(--text2);max-width:64ch}
+.say{display:grid;gap:12px}
+.say div{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.say p{padding:14px 16px;border-radius:16px;font-size:16px;line-height:1.45}
+.say .no{background:#f4f1ea;color:var(--text2)}
+.say .yes{background:var(--blue-wash)}
+.say b{display:block;font-size:13px;font-weight:700;letter-spacing:.02em;margin-bottom:2px}
+.lines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px;margin-top:22px;font-size:15px}
+.lines h3{font-family:'DM Sans',system-ui,sans-serif;font-size:15px;letter-spacing:0;margin-bottom:4px}
+.lines ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.lines a{color:#3451b8;text-underline-offset:3px}
+.lines .sm{color:var(--text2);font-size:13px}
+.hl{margin-top:22px}.hl summary{cursor:pointer;font-weight:700;padding:6px 0}.lines-h{margin-top:24px;font-size:17px;font-weight:700;font-family:'DM Sans',system-ui,sans-serif;letter-spacing:0}
+.srcs{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.srcs b{margin-right:6px}
+.srcs a{color:#3451b8;text-underline-offset:3px;overflow-wrap:anywhere}
+.pager{display:flex;justify-content:space-between;gap:16px;padding:30px 0 56px;border-top:1px solid var(--line)}
+.pager a{display:block;max-width:48%;text-decoration:none}
+.pager .dir{display:block;font-size:14px;color:var(--text2)}
+.pager .nm{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:19px}
+.pager .r{text-align:right;margin-left:auto}
+.legal h2{font-size:24px;margin-bottom:10px}
+.legal section{padding:28px 0}
+.legal p{max-width:68ch;color:var(--text2)}
+@media (max-width:860px){.hero{grid-template-columns:1fr;gap:28px;padding:36px 0 28px}.lines{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){
+  .tiles,.say div,.lines{grid-template-columns:1fr}
+  .focus div{grid-template-columns:1fr;gap:2px}
+  .flags,.note{padding:22px 20px;border-radius:20px}
+  .ruler{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pager{flex-direction:column}.pager a{max-width:none}.pager .r{text-align:left;margin-left:0}
+}
 </style>
-<script>(function(){var k='storkino-lang';document.querySelectorAll('.langs a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem(k,a.dataset.lang)}catch(e){}})});})();</script>
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
-<header>
-  <div class="wrap nav">
-    <a href="#top" class="logo" aria-label="Inicio de Storkino"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="storkBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf3ff"/><stop offset="1" stop-color="#fff0e5"/></linearGradient></defs><rect x="1" y="1" width="62" height="62" rx="19" fill="url(#storkBg)"/><path d="M24 40c-4-5-5-11-2-16 3-5 9-7 15-5 5 2 7 7 6 12-1 5-6 9-13 10" fill="#fff" stroke="#172638" stroke-width="2.2" stroke-linecap="round"/><path d="M22 35c-5-2-8-7-8-13 7 2 12 6 15 13" fill="#253a58"/><path d="M28 39c2 5 7 8 13 8 2-5 1-10-3-14" fill="#253a58"/><path d="M39 21c2-6 6-9 10-8-1 5-3 9-8 12" fill="#fff" stroke="#172638" stroke-width="2.2" stroke-linejoin="round"/><path d="M47 16l14 3-15 4" fill="#f38a69" stroke="#d96b4c" stroke-width="1.3" stroke-linejoin="round"/><circle cx="44" cy="16.5" r="1.55" fill="#172638"/><path d="M27 41l-2 11m8-11 1 11m-12 0h7m2 0h7" fill="none" stroke="#ed8b65" stroke-width="2.3" stroke-linecap="round"/><path d="M11 13l1.2 3.5 3.5 1.2-3.5 1.2-1.2 3.5-1.2-3.5-3.5-1.2 3.5-1.2z" fill="#e5b660"/></svg>storkino</a>
-    <nav class="links" aria-label="Menú principal"><a href="#gun">Guía</a><a href="#harita">Etapas</a><a href="#zor-anlar">Emergencia</a><a href="#sss">Preguntas</a></nav>
-    <div class="nav-end"><nav class="langs" aria-label="Language"><a href="/" lang="en" hreflang="en" data-lang="en">EN</a><a href="/tr/" lang="tr" hreflang="tr" data-lang="tr">TR</a><a href="/de/" lang="de" hreflang="de" data-lang="de">DE</a><a href="/fr/" lang="fr" hreflang="fr" data-lang="fr">FR</a><a href="/es/" lang="es" hreflang="es" data-lang="es" aria-current="true">ES</a></nav><a class="btn btn-primary" href="mailto:hello@storkino.com?subject=Solicitud%20de%20acceso%20anticipado%20a%20Storkino">Pedir acceso anticipado</a></div>
-  </div>
-</header>
-
-<main id="main">
-<section class="hero" id="top">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="status reveal" style="--i:0">Muy pronto en la App Store para iPhone</span>
-      <h1 class="reveal" style="--i:1">Guía de crianza.<br>Del nacimiento a los 13.</h1>
-      <p class="lede reveal" style="--i:2">Guía de crianza del nacimiento a los 13 años: guías etapa a etapa, qué decir en su lugar y un plan para lo que vives ahora. Sin cuenta, sin anuncios; tus registros se quedan en tu iPhone.</p>
-      <div class="ctas reveal" style="--i:3">
-        <a class="btn btn-primary" href="mailto:hello@storkino.com?subject=Solicitud%20de%20acceso%20anticipado%20a%20Storkino">Pedir acceso anticipado</a>
-        <a class="btn btn-ghost" href="#gun">Ver funciones</a>
-      </div>
-    </div>
-    <div class="stage">
-      <img class="art" src="/assets/hero.webp" srcset="/assets/hero-800.webp 800w, /assets/hero.webp 1500w" sizes="(max-width:900px) calc(100vw - 32px), 460px" width="1500" height="1000" alt="La cigüeña de Storkino lleva una carta por el cielo nocturno">
-      <div class="phone"><img src="/assets/shots/es/guide.webp" width="640" height="1391" alt="Pantalla Guía de Storkino: tarjeta de etapa para la edad de tu hijo y guías para ahora"></div>
-    </div>
-  </div>
-</section>
-
-<section id="gun">
-  <div class="wrap">
-    <div class="head">
-      <h2>Una guía para la edad de tu hijo.</h2>
-      <p>Muestra qué es habitual, por qué ocurre, qué puedes hacer esta semana y cuándo hablar con el médico.</p>
-    </div>
-    <div class="bento">
-      <div class="cell log">
-        <p class="big">Rabietas, orinal, sueño, empezar el colegio, pantallas, el primer móvil, amistades y más.</p>
-        <ul>
-          <li>En vez de / Prueba a decir <span>ejemplos para hoy</span></li>
-          <li>13 etapas <span>del recién nacido a los 13 años</span></li>
-          <li>Para probar esta semana <span>una breve idea en cada etapa</span></li>
-          <li>Cuándo pedir ayuda <span>señales en cada etapa y guía</span></li>
-        </ul>
-      </div>
-      <div class="cell">
-        <h3>Tu plan</h3>
-        <p>Elige con qué estás lidiando ahora. Cada tema se convierte en un pequeño plan: el siguiente paso, algo que decir y un repaso semanal.</p>
-      </div>
-      <div class="cell">
-        <h3>Llévalo al médico</h3>
-        <p>Añade una pregunta al resumen para el médico con un toque.</p>
-      </div>
-      <div class="cell sounds">
-        <h3>Revisión de un psicólogo clínico</h3>
-        <p>Un psicólogo clínico colegiado revisa las guías antes de publicarlas.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="growth" id="harita">
-  <div class="wrap">
-    <div class="growth-grid">
-      <div>
-        <div class="head" style="margin-bottom:0">
-          <h2>Etapa a etapa, del nacimiento a los 13 años.</h2>
-          <p>Cada etapa explica cómo suelen ser el pensamiento, las emociones, el lenguaje y el cuerpo a la edad de tu hijo, y por qué. Sin pruebas ni puntuaciones.</p>
-        </div>
-        <ul class="facts">
-          <li><b>Qué decir en su lugar.</b> Cada guía trae ejemplos «En vez de / Prueba a decir» que puedes usar hoy.</li>
-          <li><b>Para probar esta semana.</b> Una breve idea en cada etapa y señales por las que conviene hablar con el médico.</li>
-          <li><b>Guías de pubertad.</b> Para niñas y niños, se muestran para tu hijo si indicas el sexo.</li>
-          <li><b>Edad corregida</b> para bebés prematuros.</li>
-        </ul>
-      </div>
-      <div class="shot"><img src="/assets/shots/es/topic.webp" width="640" height="1391" loading="lazy" alt="Pantalla de la guía: rabietas y emociones grandes, con ejemplos «En vez de / Prueba a decir»"></div>
-    </div>
-    <p class="free">La etapa actual de tu hijo y la primera guía son gratis. Todas las etapas y guías forman parte de Premium.</p>
-  </div>
-</section>
-
-<section class="care" id="zor-anlar">
-  <div class="wrap care-grid">
-    <div class="shot"><img src="/assets/shots/es/emergency.webp" width="640" height="1391" loading="lazy" alt="Ficha de emergencia: botón para llamar al número de emergencias de tu país y números importantes"></div>
-    <div>
-      <div class="head"><h2>Cuando te preocupas, el siguiente paso está listo.</h2></div>
-      <dl>
-        <div><dt>Ficha de emergencia</dt><dd>Se abre sin internet. El número de emergencias de tu país está a un toque, con los números importantes y la ficha de tu hijo en la misma pantalla.</dd></div>
-        <div><dt>Líneas de ayuda</dt><dd>A partir de los 7 años, líneas de ayuda de tu país.</dd></div>
-        <div><dt>Informa, no diagnostica</dt><dd>Storkino no diagnostica, no puntúa ni hace pruebas, y no sustituye a tu médico. Si te preocupas, habla con un médico.</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
-
-<section id="gizlilik">
-  <div class="wrap privacy-wrap">
-   <div>
-    <div class="head"><h2>Tus registros se quedan en tu teléfono.</h2></div>
-    <dl class="privacy-grid">
-      <div><dt>Sin cuenta</dt><dd>No pide inicio de sesión, correo ni contraseña.</dd></div>
-      <div><dt>Registros de cuidado cifrados en el dispositivo</dt><dd>Los datos de cuidado se guardan cifrados en tu iPhone.</dd></div>
-      <div><dt>Sin anuncios ni rastreadores</dt><dd>Sin herramientas de analítica, sin redes publicitarias, sin venta de datos.</dd></div>
-      <div><dt>Tiempo opcional</dt><dd>Si lo activas, solo el nombre del lugar que escribes se envía a open-meteo.com.</dd></div>
-    </dl>
-   </div>
-   <svg class="privacy-art" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340"><rect width="320" height="340" rx="32" fill="#eceafc"/><path d="M50 88h46a17 17 0 0 0 0-34 23 23 0 0 0-43-5 15 15 0 0 0-3 39z" fill="#fff" stroke="#aaa3d3" stroke-width="2.5" stroke-linejoin="round"/><path d="M232 68q26-25 52 0q-26 25-52 0z" fill="#fff" stroke="#aaa3d3" stroke-width="2.5" stroke-linejoin="round"/><circle cx="258" cy="68" r="7.5" fill="#aaa3d3"/><path d="M40 40l74 56M228 40l60 56" stroke="#f18b70" stroke-width="5" stroke-linecap="round"/><path d="M73 104c6 14 16 22 28 26M258 100c-4 16-14 26-28 32" fill="none" stroke="#aaa3d3" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 8"/><rect x="100" y="98" width="120" height="222" rx="24" fill="#fff" stroke="#172638" stroke-width="6"/><rect x="140" y="110" width="40" height="8" rx="4" fill="#172638"/><g><circle cx="125" cy="140" r="9" fill="#ffd9c4"/><rect x="142" y="133" width="56" height="6" rx="3" fill="#172638"/><rect x="142" y="143" width="36" height="5" rx="2.5" fill="#d6d1c6"/><circle cx="125" cy="178" r="9" fill="#d9d5fb"/><rect x="142" y="171" width="48" height="6" rx="3" fill="#172638"/><rect x="142" y="181" width="44" height="5" rx="2.5" fill="#d6d1c6"/><circle cx="125" cy="216" r="9" fill="#cfdcff"/><rect x="142" y="209" width="58" height="6" rx="3" fill="#172638"/><rect x="142" y="219" width="30" height="5" rx="2.5" fill="#d6d1c6"/><circle cx="125" cy="254" r="9" fill="#ffd9c4"/><rect x="142" y="247" width="40" height="6" rx="3" fill="#172638"/></g><circle cx="214" cy="282" r="32" fill="#4267df" stroke="#eceafc" stroke-width="6"/><path d="M203 280v-8a11 11 0 0 1 22 0v8" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/><rect x="198" y="278" width="32" height="24" rx="6" fill="#fff"/><circle cx="214" cy="289" r="3.5" fill="#4267df"/></svg>
-  </div>
-</section>
-
-<section class="method" id="kaynaklar" aria-labelledby="kaynak-h">
-  <div class="wrap">
-    <div class="head">
-      <h2 id="kaynak-h">En qué se basan las guías</h2>
-      <p>Las guías se escribieron para esta app a partir de páginas publicadas por instituciones de salud y desarrollo infantil. Cada guía pasa por cuatro pasos:</p>
-    </div>
-    <ol class="steps">
-      <li><h3>Escrita a partir de la página de la institución</h3><p>Nuestro registro de fuentes anota qué página respalda cada señal de alerta.</p></li>
-      <li><h3>Lo que no tiene respaldo se quita</h3><p>Una frase sin respaldo en una página de origen se reescribe o se quita.</p></li>
-      <li><h3>Revisada en cinco idiomas</h3><p>Una prueba automática comprueba que cada guía esté completa en cinco idiomas y solo cite fuentes aprobadas.</p></li>
-      <li><h3>Revisada por un psicólogo</h3><p>Un psicólogo clínico colegiado revisa las guías antes de publicarlas.</p></li>
-    </ol>
-    <p class="orgs-intro">Entre las fuentes están:</p>
-    <ul class="orgs">
-      <li>OMS</li><li>UNICEF</li><li>AAP</li><li>CDC</li><li>NHS</li><li>NICE</li><li>NSPCC</li><li>American Academy of Sleep Medicine</li><li>Harvard Center on the Developing Child</li><li>Zero to Three</li>
-    </ul>
-    <p class="more"><a href="/es/sources/">Ver todas las fuentes y el método</a></p>
-  </div>
-</section>
-
-<section class="faq" id="sss">
-  <div class="wrap faq-grid">
-    <div class="faq-aside">
-      <div class="head"><h2>Preguntas frecuentes</h2></div>
-      <div class="shot"><img src="/assets/shots/es/plan.webp" width="640" height="1391" loading="lazy" alt="Pantalla Plan: el foco amistades y presión de grupo, con el siguiente paso y un ejemplo «En vez de / Prueba a decir»"></div>
-    </div>
-    <div>
-      <details open><summary>¿Necesito una cuenta?</summary><p>No. No hay cuenta ni inicio de sesión. Tus registros se quedan en tu iPhone y los datos de cuidado se cifran en el dispositivo.</p></details>
-      <details><summary>¿Es gratis?</summary><p>La etapa actual, la primera guía, un tema del plan, las líneas de ayuda y la tarjeta de emergencia son gratis. Premium añade todas las etapas y guías, planes con hasta tres temas e informes en PDF como el resumen para el médico. Suscripción mensual o anual, o compra única de por vida, cobrada por Apple.</p></details>
-      <details><summary>¿Para qué edades es?</summary><p>Del nacimiento a los 13 años: 13 etapas y 19 guías paso a paso.</p></details>
-      <details><summary>¿Habrá versión para Android?</summary><p>Storkino se desarrolla primero para iPhone. Todavía no hay fecha para Android.</p></details>
-      <details><summary>¿Hay un diario del bebé?</summary><p>Para niños menores de 2 años hay un diario del bebé opcional con tomas, sueño y pañales. Está desactivado hasta que lo actives en Ajustes.</p></details>
-      <details><summary>¿Storkino diagnostica?</summary><p>No. Storkino es una herramienta de registro y orientación. No diagnostica, no puntúa ni hace pruebas, y no sustituye a tu médico. En una emergencia, llama a tu número de emergencias local.</p></details>
-    </div>
-  </div>
-</section>
-
-<section class="closing">
-  <div class="wrap">
-    <img src="/assets/cta-stork.webp" width="900" height="697" loading="lazy" alt="La cigüeña de Storkino vuela con una carta e iconos de la app">
-    <h2>Cada etapa trae preguntas nuevas.<br>Las respuestas están a mano.</h2>
-    <a class="btn btn-primary" href="mailto:hello@storkino.com?subject=Solicitud%20de%20acceso%20anticipado%20a%20Storkino">Pedir acceso anticipado</a>
-  </div>
-</section>
+<header><div class="wrap nav"><a class="logo" href="/es/" aria-label="Página de inicio de Storkino"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="storkBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf3ff"/><stop offset="1" stop-color="#fff0e5"/></linearGradient></defs><rect x="1" y="1" width="62" height="62" rx="19" fill="url(#storkBg)"/><path d="M24 40c-4-5-5-11-2-16 3-5 9-7 15-5 5 2 7 7 6 12-1 5-6 9-13 10" fill="#fff" stroke="#172638" stroke-width="2.2" stroke-linecap="round"/><path d="M22 35c-5-2-8-7-8-13 7 2 12 6 15 13" fill="#253a58"/><path d="M28 39c2 5 7 8 13 8 2-5 1-10-3-14" fill="#253a58"/><path d="M39 21c2-6 6-9 10-8-1 5-3 9-8 12" fill="#fff" stroke="#172638" stroke-width="2.2" stroke-linejoin="round"/><path d="M47 16l14 3-15 4" fill="#f38a69" stroke="#d96b4c" stroke-width="1.3" stroke-linejoin="round"/><circle cx="44" cy="16.5" r="1.55" fill="#172638"/><path d="M27 41l-2 11m8-11 1 11m-12 0h7m2 0h7" fill="none" stroke="#ed8b65" stroke-width="2.3" stroke-linecap="round"/><path d="M11 13l1.2 3.5 3.5 1.2-3.5 1.2-1.2 3.5-1.2-3.5-3.5-1.2 3.5-1.2z" fill="#e5b660"/></svg>storkino</a><nav class="langs" aria-label="Idioma"><a href="/" lang="en" hreflang="en">EN</a><a href="/tr/" lang="tr" hreflang="tr">TR</a><a href="/de/" lang="de" hreflang="de">DE</a><a href="/fr/" lang="fr" hreflang="fr">FR</a><a href="/es/" lang="es" hreflang="es" aria-current="true">ES</a></nav></div></header>
+<main id="main" class="wrap">
+<div class="hero"><div><h1>Guía de crianza del nacimiento a los 13 años</h1><p>Guías gratuitas y con fuentes para cada etapa y para las preguntas que surgen por el camino. Sin cuenta, sin anuncios, sin rastreo.</p></div>
+<img src="/assets/hero-800.webp" srcset="/assets/hero-800.webp 800w, /assets/hero.webp 1500w" sizes="(max-width:860px) 100vw, 46vw" width="1500" height="1000" alt="Una cigüeña blanca lleva una carta de noche bajo una luna creciente"></div>
+<section aria-labelledby="h-ruler"><h2 id="h-ruler">Elige la edad de tu hijo</h2><ol class="ruler"><li><a href="/es/stage/0-3m/"><span class="age">0–3 meses</span><span class="t">Empezamos a conocernos</span></a></li><li><a href="/es/stage/3-6m/"><span class="age">3–6 meses</span><span class="t">Sonrisas y manos que alcanzan</span></a></li><li><a href="/es/stage/6-9m/"><span class="age">6–9 meses</span><span class="t">Sentarse y buscar</span></a></li><li><a href="/es/stage/9-12m/"><span class="age">9–12 meses</span><span class="t">Decir adiós con la mano y primeras palabras</span></a></li><li><a href="/es/stage/12-18m/"><span class="age">12–18 meses</span><span class="t">Caminar y señalar</span></a></li><li><a href="/es/stage/18-24m/"><span class="age">18 meses – 2 años</span><span class="t">Frases de dos palabras</span></a></li><li><a href="/es/stage/24-36m/"><span class="age">2–3 años</span><span class="t">Juego simbólico y rutinas</span></a></li><li><a href="/es/stage/3-4y/"><span class="age">3–4 años</span><span class="t">Compartir y hacer amigos</span></a></li><li><a href="/es/stage/4-5y/"><span class="age">4–5 años</span><span class="t">Curiosidad y vestirse</span></a></li><li><a href="/es/stage/5-7y/"><span class="age">5–7 años</span><span class="t">Empieza el colegio y la lectura</span></a></li><li><a href="/es/stage/7-9y/"><span class="age">7–9 años</span><span class="t">Amigos y habilidades escolares</span></a></li><li><a href="/es/stage/9-11y/"><span class="age">9–11 años</span><span class="t">Independencia creciente</span></a></li><li><a href="/es/stage/11-13y/"><span class="age">11 años+</span><span class="t">Pubertad y presión de grupo</span></a></li></ol></section>
+<section aria-labelledby="h-topics"><h2 id="h-topics">Guías para las dudas del día a día</h2><ul class="cards"><li><a href="/es/guide/potty/"><span class="chip">18 meses – 4 años</span><span class="t">Aprender a usar el orinal</span><span class="s">La mayoría de los niños muestran interés por el orinal entre los 18 meses y los 3 años. El aprendizaje lo marca el niño y los accidentes son una parte normal del proceso.</span></a></li><li><a href="/es/guide/school-ready/"><span class="chip">4–7 años</span><span class="t">Preparado para la escuela</span><span class="s">Entre los 4 y los 7 años, la mayoría de los niños avanzan en el autocuidado, la atención y las primeras habilidades de lectura. La madurez escolar es un proceso gradual, no un día concreto.</span></a></li><li><a href="/es/guide/screens/"><span class="chip">0–13 años</span><span class="t">Pantallas y medios digitales</span><span class="s">Los consejos sobre pantallas cambian con la edad. Los expertos sugieren evitar las pantallas antes de los 18 meses, excepto las videollamadas, y mantener el resto breve, compartido y sin pantallas por la noche.</span></a></li><li><a href="/es/guide/sleep/"><span class="chip">0–13 años</span><span class="t">El sueño por edad</span><span class="s">Los niños necesitan distintas cantidades de sueño en cada edad. Una rutina de acostarse tranquila y repetida ayuda en todas las etapas.</span></a></li><li><a href="/es/guide/puberty-talk/"><span class="chip">8 años+</span><span class="t">Hablar sobre la pubertad</span><span class="s">Empezar estas conversaciones pronto, en pequeños momentos cotidianos, ayuda a los niños a sentirse preparados y capaces de acudir a ti con sus preguntas.</span></a></li><li><a href="/es/guide/puberty-girls/"><span class="chip">9 años+</span><span class="t">La pubertad en las niñas</span><span class="s">En la mayoría de las niñas la pubertad empieza con el crecimiento de los pechos, y la regla suele llegar unos dos o tres años después. Conocer el orden y los tiempos habituales te ayuda a preparar a tu hija con calma.</span></a></li><li><a href="/es/guide/puberty-boys/"><span class="chip">9 años+</span><span class="t">La pubertad en los niños</span><span class="s">En la mayoría de los niños la pubertad empieza con el crecimiento de los testículos, y la voz y el vello corporal cambian más tarde. Conocer el orden habitual te ayuda a hablarlo con calma.</span></a></li><li><a href="/es/guide/tantrums/"><span class="chip">18 meses – 5 años</span><span class="t">Rabietas y emociones intensas</span><span class="s">Las rabietas suelen empezar alrededor de los 18 meses y son muy comunes en los niños pequeños. Se vuelven menos frecuentes a medida que los niños aprenden a hablar, y a partir de los 4 años son mucho menos comunes.</span></a></li><li><a href="/es/guide/discipline/"><span class="chip">12 meses+</span><span class="t">Límites cálidos que funcionan</span><span class="s">La disciplina funciona mejor como enseñanza, no como castigo: normas claras y constantes, mucha atención por el buen comportamiento y una aplicación tranquila de las consecuencias. La Academia Americana de Pediatría desaconseja los azotes y los castigos verbales duros, como gritar o avergonzar.</span></a></li><li><a href="/es/guide/separation/"><span class="chip">6 meses – 3 años</span><span class="t">Despedidas y reencuentros</span><span class="s">La ansiedad por la separación suele empezar a partir de los 6 meses aproximadamente y es común entre los 6 meses y los 3 años. Suele ir desapareciendo a medida que los niños llegan a entender que las personas siguen existiendo cuando no se ven, y a menudo refleja un vínculo fuerte.</span></a></li><li><a href="/es/guide/body-safety/"><span class="chip">30 meses – 7 años</span><span class="t">Mi cuerpo, mis reglas</span><span class="s">La seguridad corporal se enseña pronto, con calma y en momentos cotidianos. Usar los nombres correctos de las partes del cuerpo, explicar cuáles son las partes privadas y asegurarte de que tu hijo sepa que puede decir no y contárselo a un adulto de confianza ayudan a mantener seguros a los niños.</span></a></li><li><a href="/es/guide/bilingual/"><span class="chip">0 meses – 7 años</span><span class="t">Crecer con dos idiomas</span><span class="s">Aprender dos idiomas no causa retraso del lenguaje. Los niños suelen mezclar palabras de ambos idiomas mientras aprenden, lo cual es una etapa normal, y cuando se cuentan ambos idiomas juntos suelen conocer tantas palabras como otros niños.</span></a></li><li><a href="/es/guide/life-changes/"><span class="chip">0–13 años</span><span class="t">Cuando la vida cambia</span><span class="s">Un bebé nuevo, una mudanza, una separación o una muerte en la familia pueden desestabilizar a un niño, y el comportamiento a menudo cambia antes de que las palabras puedan explicarlo. Las explicaciones honestas y sencillas, las rutinas estables y la atención extra suelen ayudar.</span></a></li><li><a href="/es/guide/picky-eating/"><span class="chip">2–6 años</span><span class="t">La fase de los remilgos con la comida</span><span class="s">Ser quisquilloso con la comida es común en los niños pequeños y suele ser una etapa normal. Pueden hacer falta muchos intentos antes de que un niño acepte un alimento, y la presión suele producir el efecto contrario. Si tu hijo está activo, gana peso y parece estar bien, es probable que esté comiendo suficiente.</span></a></li><li><a href="/es/guide/first-phone/"><span class="chip">8 años+</span><span class="t">El primer móvil de tu hijo</span><span class="s">No hay una única edad correcta. Importa más que tu hijo esté preparado y que la familia tenga desde el principio normas claras y compartidas.</span></a></li><li><a href="/es/guide/friendships/"><span class="chip">7 años+</span><span class="t">Amistades y presión de grupo</span><span class="s">A esta edad los amigos importan cada vez más. Muchos niños pasan por peleas, se sienten excluidos o presionados para seguir al grupo, y tu apoyo constante les ayuda a afrontarlo.</span></a></li><li><a href="/es/guide/school-stress/"><span class="chip">7 años+</span><span class="t">Deberes, exámenes y preocupaciones escolares</span><span class="s">El trabajo escolar se hace más exigente a esta edad. Muchos niños lo van dejando o se preocupan por las notas; una rutina tranquila y reconocer el esfuerzo ayudan más que la presión.</span></a></li><li><a href="/es/guide/worries/"><span class="chip">6 años+</span><span class="t">Preocupaciones y ansiedad en niños mayores</span><span class="s">Preocuparse forma parte de crecer, y muchos niños pasan por épocas en que se siente enorme. Escuchar con calma y practicar con suavidad cómo afrontar los miedos ayuda a la mayoría; hay apoyo si la preocupación se apodera de todo.</span></a></li><li><a href="/es/guide/body-image/"><span class="chip">8 años+</span><span class="t">Imagen corporal, comida y aspecto</span><span class="s">A esta edad los niños se fijan en los cuerpos y se comparan con sus amigos y con las redes sociales. Cómo habla la familia de la comida y del aspecto influye en cómo se sienten consigo mismos.</span></a></li></ul></section>
+<section><div class="note"><h2>Qué es esto</h2><p>Estas guías son información para madres y padres, no un consejo médico ni un diagnóstico. Cada una se escribió a partir de páginas publicadas por instituciones de salud y desarrollo infantil como el NHS, los CDC, la AAP y la OMS, y cita sus fuentes. Las edades son rangos habituales; cada niño se desarrolla a su ritmo.</p><p><a href="/es/sources/">Cómo contrastamos las guías</a></p></div></section>
+<div style="height:48px"></div>
 </main>
-
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <span>Storkino, hello@storkino.com</span>
-      <nav aria-label="Legal"><a href="/es/privacy.html">Privacidad</a><a href="/es/terms.html">Condiciones</a><a href="/es/support.html">Soporte</a><a href="/es/sources/">Fuentes y método</a></nav>
-    </div>
-    <p class="disclaimer">Storkino no es un producto sanitario y no sustituye a tu médico. No diagnostica ni sugiere dosis. En una emergencia, llama a tu número de emergencias local.</p>
-  </div>
-</footer>
+<footer><div class="wrap"><nav aria-label="Pie de página"><a href="/es/">Storkino</a><a href="/es/sources/">Cómo contrastamos las guías</a><a href="/es/privacy.html">Privacidad</a><a href="mailto:hello@storkino.com">Contacto</a></nav></div></footer>
 </body>
 </html>
